@@ -1,0 +1,1 @@
+GitHub Pages 公開手順：GitHubで新規公開リポジトリを作成し、このフォルダのファイルをルートにアップロード。Settings > Pages > Deploy from a branch > main / (root) > Save。公開されたHTTPS URLをiPhoneのSafariで開き、共有 > ホーム画面に追加。公開リポジトリには個人の保有データやAPIキーを入れないこと。入力データは端末のlocalStorageに保存。バックアップを定期的に保存してください。株価自動取得・同期は未実装。サンプル値は添付画像由来（配当額一部は利回りから逆算）。
