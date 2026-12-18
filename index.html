@@ -29,7 +29,18 @@
 .dw-composition-stage{position:relative;isolation:isolate}.dw-composition-stage .dw-tip{position:relative;display:block;width:100%;max-width:430px;margin:8px auto 0;height:164px;min-height:164px;box-sizing:border-box;overflow:auto;background:#192b3e;border:1px solid #759baf;box-shadow:none;font-size:.85rem;line-height:1.4}.dw-composition-stage .dw-tip strong{display:block;overflow-wrap:anywhere}.dw-composition-stage .dw-tip p{margin:4px 0}.dw-composition-stage .dw-tip:disabled{border-color:#304055}.dw-composition-stage .dw-tip[hidden],.dw-legend-item[hidden]{display:none!important}.dw-composition-legend{grid-template-columns:repeat(2,minmax(0,1fr));text-align:left;gap:6px 12px}.dw-legend-item{display:grid;grid-template-columns:8px minmax(0,1fr) auto;align-items:center;gap:5px;font-size:.82rem}.dw-legend-item span:nth-child(2){overflow-wrap:anywhere}.dw-legend-dot{width:8px;height:8px;border-radius:2px}.dw-legend-toggle{width:100%;margin:4px 0 8px}.dw-composition-stage .dw-tip{font-size:.85rem}@media(max-width:480px){.dw-legend-item{font-size:.75rem}}
 
 .dw-policy-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}.dw-policy-group{min-width:0}.dw-policy-group h4{margin:8px 0}.dw-info-head{cursor:default}.dw-info-members{overflow-anchor:none}
-.dw-card-graph{position:relative;cursor:pointer;padding-right:16px;border-radius:4px}.dw-card-graph svg{position:absolute;right:0;top:0;width:13px;height:13px;color:#79d5b1}.dw-card-graph:focus-visible{outline:2px solid #79d5b1;outline-offset:2px}</style><style>.dw-bar{grid-template-columns:minmax(0,1.5fr) minmax(35px,1fr) 5.5em}.dw-bar>small{text-align:right;font-variant-numeric:tabular-nums}.dw-bar-track{height:9px;background:#344356;border-radius:4px;overflow:hidden}.dw-bar-fill{height:100%;background:#79d5b1;border-radius:4px}.dw-bar>button{text-align:left;overflow-wrap:anywhere}.dw-composition-legend{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center;margin:12px 0}.dw-composition-legend [data-kind="景気敏感"]{order:0;color:#ed7777}.dw-composition-legend [data-kind="ディフェンシブ"]{order:1;color:#72d5a0}.dw-composition-legend [data-kind="未分類"]{order:2;grid-column:1/-1;color:#aab6c5}.dw-risk-dialog{width:min(94vw,850px)!important}.dw-risk-grid{display:grid;grid-template-columns:minmax(100px,1fr) minmax(125px,1.2fr) repeat(3,minmax(70px,.7fr));gap:8px;align-items:center;overflow-x:auto;margin:12px 0}.dw-risk-grid select{width:100%;min-width:0;padding:8px 4px}.dw-risk-grid strong{font-size:12px}select[data-risk-color=green]{background:#194b39;color:#a5efc6}select[data-risk-color=red]{background:#592c34;color:#ffaaaa}select[data-risk-color=blue]{background:#28445e;color:#a9d5ff}select[data-risk-color=orange]{background:#593b28;color:#ffc38c}select[data-risk-color=gray]{background:#354052;color:#c1cbd8}.dw-card-value{font-size:1.3rem}.dw-policy-list button{display:block;margin:5px 0}.dw-policy-list summary{cursor:pointer}.quote-block{flex-shrink:0}@media(max-width:600px){.dw-risk-grid{grid-template-columns:105px 130px repeat(3,70px)}.dw-bar{grid-template-columns:minmax(0,1.3fr) minmax(30px,1fr) 4.5em}}</style><style>
+.dw-card-graph{position:relative;cursor:pointer;padding-right:16px;border-radius:4px}.dw-card-graph svg{position:absolute;right:0;top:0;width:13px;height:13px;color:#79d5b1}.dw-card-graph:focus-visible{outline:2px solid #79d5b1;outline-offset:2px}.zen-panel,.zen-box,.zen-row{display:grid;gap:9px;min-width:0;overflow-wrap:anywhere;margin:12px 0}
+.zen-box,.zen-row{padding:15px;background:#132237;color:#eef5ff;border:1px solid #35465d;border-radius:15px;text-align:left;width:100%}
+.zen-box pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto;font-size:13px}
+.zen-panel small,.zen-box small,.zen-row small{color:#b5c6db}
+.zen-green,.zen-btn{color:#75dfbb}.zen-warn{color:#ffce80}
+.zen-btn{margin:10px 0;border:1px solid #498f81;background:#133338;padding:12px;border-radius:12px}
+.zen-panel select,.zen-panel input{max-width:100%;width:100%;padding:10px;background:#142034;color:white;border:1px solid #32435a;font:inherit;border-radius:10px}
+dialog.dwWide{width:min(94vw,820px);max-width:96vw}.dwScr{margin:18px 0;line-height:1.65;color:#e3edf9;font-size:15px}.dwScr small{display:block;color:#a4b8ce;font-size:13px}.dwScr strong{display:block;color:#79e0bf;font-size:18px}.dwScr .scGrid,.dwScr .scNum{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px;margin:16px 0}.dwScr .scNum{grid-template-columns:repeat(4,1fr)}.dwScr label{color:#b9cce1;font-size:13px}.dwScr :is(input,select,button){border:1px solid #334960;border-radius:10px;background:#162638;color:#eef6ff;font:inherit;min-width:0;padding:10px;min-height:44px}.dwScr input:not([type=checkbox]){box-sizing:border-box;width:100%}.dwScr input[type=checkbox]{width:20px;vertical-align:middle;accent-color:#72dfbb}.dwScr button{cursor:pointer;margin:0}.dwScr button:hover{border-color:#79e0bf}.dwScr .scNum button:first-child{color:#79e0bf}.dwScr article{background:#102033;border:1px solid #2c435a;padding:16px;border-radius:15px;margin:10px 0}.dwScr article small{margin:5px 0}.dwScr article button{margin-top:6px;color:#79e0bf}@media(max-width:540px){.dwScr .scNum{grid-template-columns:repeat(2,1fr)}.dwScr .scGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.dwScr{font-size:14px}}
+.dw219{color:#eef4fc;text-align:left;font:15px/1.6 system-ui;overflow-wrap:anywhere}.dw219bar,.dw219cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr))}.dw219bar{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}.dw219 article,.dw219scroll{background:#142337;border:1px solid #32475f;padding:16px;border-radius:16px;min-width:0}.dw219row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #2a4058;padding:5px 0}.dw219 h3{margin:5px 0 14px}.dw219 p{font-size:14px;white-space:pre-line}.dw219 small,.dw219 a,.dw219 .dw219policy{color:#88e4c4}.dw219 article button{float:right;padding:6px;font-size:13px;width:auto}.dw219 input,.dw219 select,.dw219 button{padding:10px 8px;background:#15263b;border:1px solid #425b70;color:#fff;width:100%;min-width:0;font:inherit;border-radius:10px}.dw219 button[aria-pressed=true],.dw219bar button:not(:disabled){background:#83e2c4;color:#102033}.dw219 :disabled{opacity:.55}.dw219scroll{overflow:auto;grid-column:1/-1;padding:0}.dw219 table{border-collapse:separate;border-spacing:0;display:table;width:100%;font-size:14px}.dw219 tr{display:table-row}.dw219 td,.dw219 th{display:table-cell;white-space:pre-line;min-width:150px;padding:12px;text-align:left;border-bottom:1px solid #304456;vertical-align:top}.dw219 th{background:#1d354a;color:#9feacd}.dw219 th:first-child{position:sticky;left:0;min-width:92px;width:100px;z-index:1}
+.dw219 *{box-sizing:border-box}.dw219scroll{max-height:66vh;isolation:isolate;overscroll-behavior:contain}.dw219scroll table{table-layout:fixed;width:100%}.dw219scroll table tr:first-child th{position:sticky;top:0;z-index:2;vertical-align:bottom}.dw219scroll table tr:first-child th:first-child{z-index:3}.dw219scroll table th:first-child{width:125px}.dw219scroll table th,.dw219scroll table td{min-width:0;padding:10px;border-right:1px solid #273c52;word-break:normal;overflow-wrap:anywhere}.dw219scroll th small,.dw219 .acct small{display:block;font-size:12px;color:#b0c0d0;font-weight:400}.dw219 .num,.dw219row b{text-align:right;font-variant-numeric:tabular-nums;color:#eff5ff}.dw219 .lead{background:#143c3b;color:#90f1cd;font-weight:700}.dw219 .miss{color:#ffc180;background:#432f23}.dw219 .acct{clear:both;text-align:left;margin-bottom:10px;color:#89e8c6;font-size:13px}.dw219 .acct button{float:none;width:auto;padding:6px 9px;font-size:13px}.dw219 .legend{color:#b4c7db;font-size:13px}.dw219 .dw219row{font-size:14px}.dw219 .dw219row:nth-of-type(5n){border-bottom-color:#48657e}.dw219 button{cursor:pointer}.dw219 button:disabled{cursor:default}
+.dw219 .check221{color:#ffce83;background:#403224}.dw219 .summary221{background:#102f36;border:1px solid #305563;border-radius:12px;margin:14px 0;padding:12px 14px;color:#d8f5eb}.dw219 .summary221 strong{color:#93edce}.dw219 .summary221 a{display:inline}.dw219 .part221{padding:8px 0;color:#bfd0e1;font-size:13px;white-space:pre-line}.dw219 .part221 a{display:block}.dw219 .dw219row b{flex-shrink:0}.dw219 .dw219row{flex-wrap:wrap}.dw219 .dw219row b{margin-left:auto}.dw219 .dw219scroll td.num{white-space:pre-line}
+</style><style>.dw-bar{grid-template-columns:minmax(0,1.5fr) minmax(35px,1fr) 5.5em}.dw-bar>small{text-align:right;font-variant-numeric:tabular-nums}.dw-bar-track{height:9px;background:#344356;border-radius:4px;overflow:hidden}.dw-bar-fill{height:100%;background:#79d5b1;border-radius:4px}.dw-bar>button{text-align:left;overflow-wrap:anywhere}.dw-composition-legend{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center;margin:12px 0}.dw-composition-legend [data-kind="景気敏感"]{order:0;color:#ed7777}.dw-composition-legend [data-kind="ディフェンシブ"]{order:1;color:#72d5a0}.dw-composition-legend [data-kind="未分類"]{order:2;grid-column:1/-1;color:#aab6c5}.dw-risk-dialog{width:min(94vw,850px)!important}.dw-risk-grid{display:grid;grid-template-columns:minmax(100px,1fr) minmax(125px,1.2fr) repeat(3,minmax(70px,.7fr));gap:8px;align-items:center;overflow-x:auto;margin:12px 0}.dw-risk-grid select{width:100%;min-width:0;padding:8px 4px}.dw-risk-grid strong{font-size:12px}select[data-risk-color=green]{background:#194b39;color:#a5efc6}select[data-risk-color=red]{background:#592c34;color:#ffaaaa}select[data-risk-color=blue]{background:#28445e;color:#a9d5ff}select[data-risk-color=orange]{background:#593b28;color:#ffc38c}select[data-risk-color=gray]{background:#354052;color:#c1cbd8}.dw-card-value{font-size:1.3rem}.dw-policy-list button{display:block;margin:5px 0}.dw-policy-list summary{cursor:pointer}.quote-block{flex-shrink:0}@media(max-width:600px){.dw-risk-grid{grid-template-columns:105px 130px repeat(3,70px)}.dw-bar{grid-template-columns:minmax(0,1.3fr) minmax(30px,1fr) 4.5em}}</style><style>
 .dw-direct-setting{display:flex;width:100%;align-items:center;justify-content:space-between;text-align:left;gap:12px;font-weight:700;margin:12px 0}.dw-direct-setting small{display:block;font-weight:400;margin-top:5px}.dw-direct-setting>span:last-child{font-size:24px;color:#79d5b1}
 #list.dw-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:12px;align-items:start}#list.dw-card-grid> :not(details[id^="stock-"]),#list.dw-card-grid>details[open]{grid-column:1/-1}#list.dw-card-grid>details[id^="stock-"]{min-width:0;margin:0}#list.dw-card-grid>details[id^="stock-"]:only-of-type{grid-column:1/-1}
 .dw-holding-summary{display:block}.dw-holding-card{display:grid;gap:12px;font-variant-numeric:tabular-nums}.dw-card-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}.dw-card-name{min-width:0;overflow-wrap:anywhere}.dw-card-name strong{display:block;font-size:1.05rem;line-height:1.35}.dw-card-name small{display:block}.dw-card-sector{font-size:11px;margin-top:5px}.dw-card-valuation{text-align:right;white-space:nowrap}.dw-card-valuation small,.dw-card-valuation strong,.dw-card-valuation span{display:block}.dw-card-valuation strong{font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.3}.dw-card-valuation span{font-size:12px;margin-top:3px}.dw-card-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px;border-top:1px solid #2b3b4e;border-bottom:1px solid #2b3b4e;padding:12px 0}.dw-card-metrics small{display:block;font-size:11px;line-height:1.4}.dw-card-metrics strong{display:block;font-size:1rem;white-space:nowrap;margin-top:3px}.dw-card-metrics .dw-div strong{color:#79d5b1}.dw-card-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px}.dw-card-foot small{font-size:10px}.dw-card-source{font-size:10px;color:#a4afc2}.dw-card-sector[data-kind="ディフェンシブ"]{color:#79d5b1}.dw-card-sector[data-kind="景気敏感"]{color:#ed9292}.dw-card-sector[data-kind="未分類"]{color:#a4afc2}
@@ -47,7 +58,18 @@
 .dw-tip-link{position:relative;display:block;width:100%;box-sizing:border-box;text-align:left;white-space:normal;line-height:1.45;padding:10px 30px 10px 10px;color:inherit;font:inherit;min-height:0}
 .dw-tip-link p{margin:6px 0}.dw-tip-link small{display:block;white-space:normal}.dw-tip-link:disabled{opacity:1;cursor:default}.dw-tip-link:not(:disabled){cursor:pointer}.dw-tip-link:not(:disabled):hover{border-color:#79d5b1}.dw-tip-arrow{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:24px;color:#79d5b1}
 .dw-composition-legend{margin:4px 0}
-.dw-info-head{position:relative;display:grid;text-align:left;width:100%;background:transparent;border:0;padding:0;gap:6px}.dw-info-head strong:nth-child(2){font-size:1.6rem}.dw-info-arrow{position:absolute;right:4px;top:40%;color:#79d5b1}.dw-info-members{display:grid;gap:5px;margin-top:10px;max-height:280px;overflow:auto}.dw-info-members button{width:100%}.dw-policy-bulk textarea{box-sizing:border-box;min-height:120px;background:#172536;color:inherit;border:1px solid #354559;border-radius:8px;padding:10px}.dw-policy-bulk{margin:12px 0}.dw-policy-head{display:flex;align-items:center;justify-content:space-between;text-align:left;width:100%;gap:8px;background:transparent;border:0;padding:4px 0 12px}.dw-policy-head+ .line{flex-wrap:wrap}.dw-policy-head~[hidden]{display:none!important}.dw-pass{color:#75d4a0!important}.dw-fail{color:#f39797!important}.dw-unjudged{color:#929eae!important}.dw-api-direct{display:flex;width:100%;align-items:center;justify-content:space-between;text-align:left;gap:12px;color:inherit}.dw-api-direct small{display:block;margin-top:6px;color:#9cabbc}.dw-api-direct>span:last-child{color:#79d5b1;font-size:1.5em}.dw-policy-read{display:block;margin:3px 0 8px auto;padding:5px 10px;font-size:.85rem}#stockRefreshStatus{display:block;overflow-wrap:anywhere}</style><body><aside class="sidebar"><div class="brand"><span class="brandmark">DW</span><div>Dividend Watch<small>PORTFOLIO INTELLIGENCE</small></div></div><nav id="tabs" aria-label="メインメニュー"><button data-tab="home"><span aria-hidden="true">▦</span><span>ダッシュボード</span></button><button data-tab="all"><span aria-hidden="true">▤</span><span>全銘柄</span></button><button data-tab="hold"><span aria-hidden="true">◉</span><span>保有銘柄</span></button><button data-tab="watch"><span aria-hidden="true">☆</span><span>検討銘柄</span></button><button data-tab="rank"><span aria-hidden="true">▥</span><span>財務ランキング</span></button><button data-tab="portfolio"><span aria-hidden="true">◈</span><span>分散分析</span></button><button data-tab="candidate"><span aria-hidden="true">◎</span><span>購入候補分析</span></button><button data-tab="calendar"><span aria-hidden="true">▦</span><span>配当カレンダー</span></button><button data-tab="trades"><span aria-hidden="true">↔</span><span>約定履歴</span></button><button data-tab="settings"><span aria-hidden="true">⚙</span><span>設定</span></button><button id="moreNav" type="button" aria-haspopup="dialog"><span aria-hidden="true">⋯</span><span>その他</span></button></nav><div class="version">VERSION 2.1.0</div></aside><div class="workspace"><header class="topbar"><div><small>MY PORTFOLIO</small><h1 id="pageTitle">ダッシュボード</h1></div></header><section id="dash"></section><section id="settingsPanel" hidden><h2>データ管理</h2><div class="settings-group"><h3>証券口座データの取り込み</h3><div class="tools"><button id="holdcsv">保有銘柄CSVを取り込む</button><button id="tradecsv">約定履歴CSVを取り込む</button></div><input type="file" id="csv" accept=".csv" hidden><small>保有CSVは保有一覧を置き換え、約定CSVは履歴に追加します。</small><p id="status" aria-live="polite"></p></div><div class="settings-group"><h3>クラウド同期</h3><p id="cloudStatus">未確認</p><p><label><input type="checkbox" id="cloudAuto">自動同期（1分ごと）</label></p><small>アプリ表示中に端末間の変更を同期します。競合時は上書きせず停止します。</small><details open><summary>手動同期・データ復旧</summary><div class="tools"><button id="cloudNow">今すぐ同期</button><button id="cloudInit">クラウドへアップロード（上書き）</button><button id="cloudPull">クラウドからダウンロード</button><button id="cloudTest">クラウド接続テスト</button><button id="cloudDiff">同期差分・競合詳細（読み取り専用）</button><small id="cloudDiagnostic" style="display:block;white-space:pre-wrap;overflow-wrap:anywhere" aria-live="polite"></small></div><small>アップロードは端末を正としてクラウドを置き換え、ダウンロードは逆方向です。競合時も手動で上書きできます。手動同期はバックアップを作成しません。必要に応じて先にバックアップ保存を実行してください。成功後は自動同期を再開します（ONの場合）。</small></details></div><div class="settings-group"><h3>バックアップ・復元</h3><div class="dw-back"><button id="export">バックアップ保存</button><small>現在の端末データをファイルに保存します。</small><button id="import">バックアップから復元</button><small>保存済みファイルで端末データを復元します。</small><button id="cloudUndo">同期前バックアップの復元方法</button><small>保存したJSONから復元します。旧退避データが残っている場合はファイルに保存できます。</small></div><input type="file" id="file" accept="application/json" hidden></div><details class="settings-group dw-settings-fold"><summary>情報更新</summary><div class="dw-settings-inner"><button id="updateAll">まとめて更新</button><details><summary>個別に更新</summary><div class="tools"><button id="refresh">株価更新</button><button id="divrefresh">配当更新</button><button id="finrefresh">財務更新</button><button id="forecastrefresh">予想更新</button></div></details><p id="finstatus" aria-live="polite">財務API残量：未確認</p></div></details><h2>投資・分析設定</h2><details class="settings-group dw-settings-fold"><summary>ポートフォリオ管理</summary><div class="dw-settings-inner"><button id="divLimitSetting" onclick="holdingSettings()">配当割合目安</button><button id="rateSetting">下落率設定</button><button id="goalSetting">年間配当目標</button></div></details><button type="button" class="settings-group dw-direct-setting" id="sectorConfig"><span>業種別 景気感応度・耐性設定<small>ディフェンシブ・景気敏感・3軸耐性</small></span><span aria-hidden="true">›</span></button><details class="settings-group dw-settings-fold"><summary>財務評価基準</summary><div class="dw-settings-inner"><div id="criteriaPanel" class="metric"></div></div></details><details class="settings-group dw-settings-fold"><summary>通知設定</summary><div class="dw-settings-inner"><button id="pushConfig">目安到達通知 ON / OFF</button><button id="openHits">到達一覧</button><button id="alertConfig">メール通知設定</button><small>同期済みの銘柄を終値で判定。保有銘柄の個別下落率は銘柄編集で設定できます。</small></div></details><h2>システム設定</h2><details class="settings-group dw-settings-fold"><summary>自動更新・更新間隔</summary><div class="dw-settings-inner"><p><label><input type="checkbox" id="autoToggle">自動更新（アプリ表示中）</label></p><small>株価はGASの定期実行設定後、営業日16時台に更新。上の設定は配当・財務用。</small><div id="intervalPanel"></div><small>PCで自動更新、スマホは自動同期のみの運用を推奨します。</small><small id="autoStatus"></small></div></details><button id="config" class="settings-group dw-api-direct" type="button"><span><strong>API・接続管理</strong><small>API使用状況・認証・接続設定</small></span><span aria-hidden="true">›</span></button><details class="settings-group dw-settings-fold"><summary>アプリ情報</summary><div class="dw-settings-inner"><small>VERSION 2.1.0</small><p>変更履歴：<br>2.1.0 終値更新・目安到達通知・Scriptable連携。<br>2.0.7 保有・検討重複解消、配当方針全文表示・コピー、銘柄一覧株価更新、API管理直接表示。<br>2.0.6 同期データ一致時の競合自動解除・比較の正規化。<br>2.0.5 財務評価ランクをV1・V2で統一（1未達・未判定なしはB）。<br>2.0.4 財務判定・目標購入単価を年間配当予想に統一。<br>2.0.3 購入候補分析に保有銘柄・対象切替を追加。<br>2.0.2 配当カレンダーの年間予想を予想優先・実績補完に統一<br>2.0.1 保有銘柄カードの取得利回り2項目を非表示<br>2.0.0 配当・業績予想の普通配当2項目を非表示<br>1.9.19 年度別前年比色分け・同期差分詳細<br>1.9.18 メモ検索・スマホメニュー・年度別グラフ表示統一<br>1.9.17 実績・予想利回り並列表示、財務判定色・表示精度統一<br>1.9.16 概要・銘柄カードから配当グラフを直接表示<br>1.9.15 APIのnull項目取得・年間配当判定理由表示<br>1.9.14 通常年間配当の根拠確認・公式IR補完・分割予想維持<br>1.9.13 分割調整済み年間配当の取得・旧予想キャッシュ更新<br>1.9.12 配当API原データ診断・個別更新キャッシュ回避<br>1.9.11 配当計算・普通配当基準の目標価格修正<br>1.9.10 クラウド接続診断・通信再試行・バックアップなし同期<br>1.9.9 手動同期の保存確認廃止・変更履歴の縦表示<br>1.9.8 同期バックアップのファイル化・競合判定軽量化<br>1.9.7 投資メモ・手動同期の簡素化<br>1.9.6 検討銘柄カード・一覧切替、業種・景気感応度表示<br>1.9.5 配当方針複数銘柄一括登録・調査進捗<br>1.9.4 配当方針折りたたみ・一括登録常時表示・配当グラフ最新側初期表示<br>1.9.3 配当予想を上部へ・配当グラフ一本化・一覧表削除<br>1.9.2 配当方針メモ・調査プロンプト・一括入力対応<br>1.9.1 銘柄設定保存時の詳細・タブ・表示位置維持<br>1.9.0 業種内銘柄常時表示・配当グラフ初期表示・一括入力簡略化・検討銘柄の還元方針集計<br>1.8.9 公式資料の複数登録・番号対応・個別編集</p></div></details></section><div id="stockTools"><div class="tools"><button id="stockHits" type="button">到達一覧</button><button id="stockRefresh" type="button">株価更新</button><small id="stockQuoteDate"></small></div><small id="stockRefreshStatus" aria-live="polite"></small><div class="tools"><input id="search" placeholder="銘柄名・コード・メモ検索"><select id="sort"><option value="code">コード順</option><option value="near">目標価格に近い順</option><option value="value">評価額が大きい順</option><option value="actualYield">実績時価利回りが高い順</option><option value="yield">予想時価利回りが高い順</option><option value="acqYield">取得利回りが高い順</option><option value="annualDiv">年間配当金が多い順</option></select></div></div><main id="list"></main></div><dialog id="dlg"><form id="form"><h2>銘柄編集</h2><div id="fields"></div><button type="submit">保存</button><button type="button" id="cancel">キャンセル</button></form></dialog><script>
+.dw-info-head{position:relative;display:grid;text-align:left;width:100%;background:transparent;border:0;padding:0;gap:6px}.dw-info-head strong:nth-child(2){font-size:1.6rem}.dw-info-arrow{position:absolute;right:4px;top:40%;color:#79d5b1}.dw-info-members{display:grid;gap:5px;margin-top:10px;max-height:280px;overflow:auto}.dw-info-members button{width:100%}.dw-policy-bulk textarea{box-sizing:border-box;min-height:120px;background:#172536;color:inherit;border:1px solid #354559;border-radius:8px;padding:10px}.dw-policy-bulk{margin:12px 0}.dw-policy-head{display:flex;align-items:center;justify-content:space-between;text-align:left;width:100%;gap:8px;background:transparent;border:0;padding:4px 0 12px}.dw-policy-head+ .line{flex-wrap:wrap}.dw-policy-head~[hidden]{display:none!important}.dw-pass{color:#75d4a0!important}.dw-fail{color:#f39797!important}.dw-unjudged{color:#929eae!important}.dw-api-direct{display:flex;width:100%;align-items:center;justify-content:space-between;text-align:left;gap:12px;color:inherit}.dw-api-direct small{display:block;margin-top:6px;color:#9cabbc}.dw-api-direct>span:last-child{color:#79d5b1;font-size:1.5em}.dw-policy-read{display:block;margin:3px 0 8px auto;padding:5px 10px;font-size:.85rem}#stockRefreshStatus{display:block;overflow-wrap:anywhere}</style><style>
+.dw-health{display:grid;gap:10px;margin-top:16px;font-size:.9rem;line-height:1.65;overflow-wrap:anywhere}
+.dw-health section{border:1px solid #35475a;border-radius:14px;padding:14px;color:#b9c8d9;background:#111e2e}
+.dw-health header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;color:#f0f5ff;margin-bottom:6px;font-size:1rem}
+.dw-health b{color:#79d5b1}.dw-health .warn{color:#ffca80}
+.dw-change-row,.dw-change-line{display:grid;gap:5px;text-align:left;width:100%;padding:12px;margin:6px 0;border-radius:12px;background:#112032;color:#eaf2fa;overflow-wrap:anywhere;white-space:normal}
+.dw-change-row span{font-size:.9rem}.tone1{color:#79d5b1}.tone2{color:#ffce83}.tone3{color:#a0c9ff}.tone4{color:#ffa9a6}
+.dw-change-toggle{display:flex;gap:8px;justify-content:space-between;padding:12px 0;border-bottom:1px solid #344457;align-items:center;flex-wrap:wrap}
+.dw-change-toggle strong{flex:1}.dw-change-toggle label{display:flex;align-items:center;gap:4px}
+.dw-change-toggle input[type=checkbox]{width:20px;height:20px;accent-color:#79d5b1}
+#dwChanges select{display:block;width:100%;margin-top:12px}
+</style><body><aside class="sidebar"><div class="brand"><span class="brandmark">DW</span><div>Dividend Watch<small>PORTFOLIO INTELLIGENCE</small></div></div><nav id="tabs" aria-label="メインメニュー"><button data-tab="home"><span aria-hidden="true">▦</span><span>ダッシュボード</span></button><button data-tab="all"><span aria-hidden="true">▤</span><span>全銘柄</span></button><button data-tab="hold"><span aria-hidden="true">◉</span><span>保有銘柄</span></button><button data-tab="watch"><span aria-hidden="true">☆</span><span>検討銘柄</span></button><button data-tab="rank"><span aria-hidden="true">▥</span><span>財務ランキング</span></button><button data-tab="portfolio"><span aria-hidden="true">◈</span><span>分散分析</span></button><button data-tab="candidate"><span aria-hidden="true">◎</span><span>購入候補分析</span></button><button data-tab="calendar"><span aria-hidden="true">▦</span><span>配当カレンダー</span></button><button data-tab="trades"><span aria-hidden="true">↔</span><span>約定履歴</span></button><button data-tab="settings"><span aria-hidden="true">⚙</span><span>設定</span></button><button id="moreNav" type="button" aria-haspopup="dialog"><span aria-hidden="true">⋯</span><span>その他</span></button></nav><div class="version">VERSION 2.2.1</div></aside><div class="workspace"><header class="topbar"><div><small>MY PORTFOLIO</small><h1 id="pageTitle">ダッシュボード</h1></div></header><section id="dash"></section><section id="settingsPanel" hidden><h2>データ管理</h2><div class="settings-group"><h3>証券口座データの取り込み</h3><div class="tools"><button id="holdcsv">保有銘柄CSVを取り込む</button><button id="tradecsv">約定履歴CSVを取り込む</button></div><input type="file" id="csv" accept=".csv" hidden><small>保有CSVは保有一覧を置き換え、約定CSVは履歴に追加します。</small><p id="status" aria-live="polite"></p></div><div class="settings-group"><h3>クラウド同期</h3><p id="cloudStatus">未確認</p><p><label><input type="checkbox" id="cloudAuto">自動同期（1分ごと）</label></p><small>アプリ表示中に端末間の変更を同期します。競合時は上書きせず停止します。</small><details open><summary>手動同期・データ復旧</summary><div class="tools"><button id="cloudNow">今すぐ同期</button><button id="cloudInit">クラウドへアップロード（上書き）</button><button id="cloudPull">クラウドからダウンロード</button><button id="cloudTest">クラウド接続テスト</button><button id="cloudDiff">同期差分・競合詳細（読み取り専用）</button><small id="cloudDiagnostic" style="display:block;white-space:pre-wrap;overflow-wrap:anywhere" aria-live="polite"></small></div><small>アップロードは端末を正としてクラウドを置き換え、ダウンロードは逆方向です。競合時も手動で上書きできます。手動同期はバックアップを作成しません。必要に応じて先にバックアップ保存を実行してください。成功後は自動同期を再開します（ONの場合）。</small></details></div><div class="settings-group"><h3>バックアップ・復元</h3><div class="dw-back"><button id="export">バックアップ保存</button><small>現在の端末データをファイルに保存します。</small><button id="import">バックアップから復元</button><small>保存済みファイルで端末データを復元します。</small><button id="cloudUndo">同期前バックアップの復元方法</button><small>保存したJSONから復元します。旧退避データが残っている場合はファイルに保存できます。</small></div><input type="file" id="file" accept="application/json" hidden></div><details class="settings-group dw-settings-fold"><summary>情報更新</summary><div class="dw-settings-inner"><button id="updateAll">まとめて更新</button><details><summary>個別に更新</summary><div class="tools"><button id="refresh">株価更新</button><button id="divrefresh">配当更新</button><button id="finrefresh">財務更新</button><button id="forecastrefresh">予想更新</button></div></details><p id="finstatus" aria-live="polite">財務API残量：未確認</p></div></details><h2>投資・分析設定</h2><details class="settings-group dw-settings-fold"><summary>ポートフォリオ管理</summary><div class="dw-settings-inner"><button id="divLimitSetting" onclick="holdingSettings()">配当割合目安</button><button id="rateSetting">下落率設定</button><button id="goalSetting">年間配当目標</button></div></details><button type="button" class="settings-group dw-direct-setting" id="sectorConfig"><span>業種別 景気感応度・耐性設定<small>ディフェンシブ・景気敏感・3軸耐性</small></span><span aria-hidden="true">›</span></button><details class="settings-group dw-settings-fold"><summary>財務評価基準</summary><div class="dw-settings-inner"><div id="criteriaPanel" class="metric"></div></div></details><details class="settings-group dw-settings-fold"><summary>通知設定</summary><div class="dw-settings-inner"><button id="pushConfig">目安到達通知 ON / OFF</button><button id="openHits">到達一覧</button><button id="alertConfig">メール通知設定</button><small>同期済みの銘柄を終値で判定。保有銘柄の個別下落率は銘柄編集で設定できます。</small></div></details><h2>システム設定</h2><details class="settings-group dw-settings-fold"><summary>自動更新・更新間隔</summary><div class="dw-settings-inner"><p><label><input type="checkbox" id="autoToggle">自動更新（アプリ表示中）</label></p><small>株価はGASの定期実行設定後、営業日16時台に更新。上の設定は配当・財務用。</small><div id="intervalPanel"></div><small>PCで自動更新、スマホは自動同期のみの運用を推奨します。</small><small id="autoStatus"></small></div></details><button id="config" class="settings-group dw-api-direct" type="button"><span><strong>API・接続管理</strong><small>API使用状況・認証・接続設定</small></span><span aria-hidden="true">›</span></button><details class="settings-group dw-settings-fold"><summary>アプリ情報</summary><div class="dw-settings-inner"><small>VERSION 2.2.1</small><p>変更履歴：<br>2.2.1 利回りの比較と配当内訳。<br>2.2.0 一次指標と登録・評価を比較表に追加。<br>2.1.9 財務と配当方針の比較。<br>2.1.8 三次判定・配当方針の比較。<br>2.1.7 二次財務判定。<br>2.1.6 条件保存・新規候補・通知。<br>2.1.5 普通株スクリーニング。<br>2.1.4 ZENITH Code 配当方針。<br>2.1.3 配当予想の変更と財務リスク。<br>2.1.2 取得異常・復旧通知。<br>2.1.1 取得状況の表示。<br>2.1.0 終値更新・目安到達通知・Scriptable連携。<br>2.0.7 保有・検討重複解消、配当方針全文表示・コピー、銘柄一覧株価更新、API管理直接表示。<br>2.0.6 同期データ一致時の競合自動解除・比較の正規化。<br>2.0.5 財務評価ランクをV1・V2で統一（1未達・未判定なしはB）。<br>2.0.4 財務判定・目標購入単価を年間配当予想に統一。<br>2.0.3 購入候補分析に保有銘柄・対象切替を追加。<br>2.0.2 配当カレンダーの年間予想を予想優先・実績補完に統一<br>2.0.1 保有銘柄カードの取得利回り2項目を非表示<br>2.0.0 配当・業績予想の普通配当2項目を非表示<br>1.9.19 年度別前年比色分け・同期差分詳細<br>1.9.18 メモ検索・スマホメニュー・年度別グラフ表示統一<br>1.9.17 実績・予想利回り並列表示、財務判定色・表示精度統一<br>1.9.16 概要・銘柄カードから配当グラフを直接表示<br>1.9.15 APIのnull項目取得・年間配当判定理由表示<br>1.9.14 通常年間配当の根拠確認・公式IR補完・分割予想維持<br>1.9.13 分割調整済み年間配当の取得・旧予想キャッシュ更新<br>1.9.12 配当API原データ診断・個別更新キャッシュ回避<br>1.9.11 配当計算・普通配当基準の目標価格修正<br>1.9.10 クラウド接続診断・通信再試行・バックアップなし同期<br>1.9.9 手動同期の保存確認廃止・変更履歴の縦表示<br>1.9.8 同期バックアップのファイル化・競合判定軽量化<br>1.9.7 投資メモ・手動同期の簡素化<br>1.9.6 検討銘柄カード・一覧切替、業種・景気感応度表示<br>1.9.5 配当方針複数銘柄一括登録・調査進捗<br>1.9.4 配当方針折りたたみ・一括登録常時表示・配当グラフ最新側初期表示<br>1.9.3 配当予想を上部へ・配当グラフ一本化・一覧表削除<br>1.9.2 配当方針メモ・調査プロンプト・一括入力対応<br>1.9.1 銘柄設定保存時の詳細・タブ・表示位置維持<br>1.9.0 業種内銘柄常時表示・配当グラフ初期表示・一括入力簡略化・検討銘柄の還元方針集計<br>1.8.9 公式資料の複数登録・番号対応・個別編集</p></div></details></section><div id="stockTools"><div class="tools"><button id="stockHits" type="button">到達一覧</button><button id="stockRefresh" type="button">株価更新</button><small id="stockQuoteDate"></small></div><small id="stockRefreshStatus" aria-live="polite"></small><div class="tools"><input id="search" placeholder="銘柄名・コード・メモ検索"><select id="sort"><option value="code">コード順</option><option value="near">目標価格に近い順</option><option value="value">評価額が大きい順</option><option value="actualYield">実績時価利回りが高い順</option><option value="yield">予想時価利回りが高い順</option><option value="acqYield">取得利回りが高い順</option><option value="annualDiv">年間配当金が多い順</option></select></div></div><main id="list"></main></div><dialog id="dlg"><form id="form"><h2>銘柄編集</h2><div id="fields"></div><button type="submit">保存</button><button type="button" id="cancel">キャンセル</button></form></dialog><script>
 // Closing prices are a separate read model. Keep the original fields in the sync snapshot.
 const closeBase=new WeakMap(),closeFields=['price','quoteDate','prev'];
 let closeBook={},closeSerial=0;
@@ -132,7 +154,8 @@ async function hitList(){
 }
 async function pushSettings(){
  const d=simpleDialog('目安到達通知'),msg=el('p'),on=el('button','通知をON'),off=el('button','通知をOFF');
- d.append(el('small','この端末のみ。iPhoneではホーム画面から起動してください。通知は同期済みの銘柄が対象です。'),msg,on,off);
+ d.append(el('small','この端末のみ。iPhoneではホーム画面から起動してください。通知は同期済みの銘柄が対象です。OFFにすると取得異常・復旧通知と配当・財務通知も停止します。'),msg,on,off);
+ const changes=el('button','配当・財務の通知設定');changes.onclick=changeSettings;d.insertBefore(changes,off);
  const id=localStorage.getItem('dw-push-id')||crypto.randomUUID();
  localStorage.setItem('dw-push-id',id);
  msg.textContent=localStorage.getItem('dw-push-on')==='1'?'登録済み（この端末）':'OFF';
@@ -213,7 +236,7 @@ function dividendStrength(s){
  const memoLabel=el('label','補足・注意事項（メモ）'),memo=el('textarea');memo.rows=5;memo.value=policy.memo??'';memo.placeholder='例：業績悪化時の例外規定、資料の確認状況など';memo.style.cssText='display:block;width:100%;box-sizing:border-box;resize:vertical;background:#172536;color:inherit;border:1px solid #354559;border-radius:8px;padding:10px;font:inherit';inputs.memo=memo;memoLabel.append(memo);form.append(memoLabel,policyReadButton("補足・注意事項",memo),el('small','任意入力・複数行対応。空欄にして保存するとメモを削除できます。'));
  if(s.policy)form.append(el('p','既存メモ：'+s.policy));const b=el('button','配当方針を保存');b.dataset.policySave='1';b.onclick=()=>{const v=Object.fromEntries(Object.entries(inputs).map(([k,i])=>[k,i.value.trim()]));let documents=[],seen=new Map();for(let r of readDocs()){let u;try{u=dwPolicyUrl(r.url)}catch(e){alert(r.url+'：'+e.message);return}if(u&&seen.has(u)){let old=seen.get(u);for(let k of ['source','date'])if(dwPolicyUnknown(old[k])&&!dwPolicyUnknown(r[k]))old[k]=r[k];continue}documents.push(r);if(u)seen.set(u,r)}let first=documents[0]||{};s.policyInfo={...policy,...v,documents,source:first.source||'',url:first.url||'',date:first.date||''};save(s.code)};form.append(b);
 
- const policyBox=el('div','','metric'),head=el('button','','dw-policy-head'),heading=el('strong','公式資料に基づく配当方針'),arrow=el('span','⌄');head.type='button';head.append(heading,arrow);const meta=el('div','','line'),bulkButton=el('button','一括登録');bulkButton.type='button';meta.append(el('small','最終確認日：'+(policy.checked||'未確認')),bulkButton);policyBox.dataset.policyPanel='1';policyBox.append(head,meta,form);const setOpen=v=>{form.hidden=!v;head.setAttribute('aria-expanded',String(v));arrow.textContent=v?'⌃':'⌄'};head.onclick=()=>setOpen(form.hidden);bulkButton.onclick=()=>{setOpen(true);bulk.open=true;ta.focus({preventScroll:true})};setOpen(rankStock===s.code&&rankDetailTab==='配当');policyBox.dwSetOpen=setOpen;policyBox.dwForm=form;d.append(policyBox);return d;
+ const policyBox=el('div','','metric'),head=el('button','','dw-policy-head'),heading=el('strong','公式資料に基づく配当方針'),arrow=el('span','⌄');head.type='button';head.append(heading,arrow);const meta=el('div','','line'),bulkButton=el('button','一括登録');bulkButton.type='button';meta.append(el('small','最終確認日：'+(policy.checked||'未確認')),bulkButton);policyBox.dataset.policyPanel='1';policyBox.append(head,meta,form);if(!isETF(s))policyBox.append(zenButton(s.code));const setOpen=v=>{form.hidden=!v;head.setAttribute('aria-expanded',String(v));arrow.textContent=v?'⌃':'⌄'};head.onclick=()=>setOpen(form.hidden);bulkButton.onclick=()=>{setOpen(true);bulk.open=true;ta.focus({preventScroll:true})};setOpen(rankStock===s.code&&rankDetailTab==='配当');policyBox.dwSetOpen=setOpen;policyBox.dwForm=form;d.append(policyBox);return d;
 }
 function dwPolicyUnknown(v){return !v||/^(未確認|不明|未入力|—|-)$/u.test(v.trim())}
 function dwPolicyParts(v){let a=String(v||'').split(/([①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳])/u),out=[];if(a[0].trim())out.push({id:'',value:a[0].trim()});for(let i=1;i<a.length;i+=2)out.push({id:a[i],value:(a[i+1]||'').trim().replace(/[／、\s]+$/u,'')});return out}
@@ -245,7 +268,742 @@ function dwAmount(s,m){return m==='cost'?s.cost:m==='forecast'?(basis(s)==null?n
 function dwSwitch(host,mode,cb,opts=[['value','評価額'],['cost','取得額'],['forecast','配当金']]){let t=el('div','','tools');for(let [v,n] of opts){let b=el('button',n);b.classList.toggle('active',mode===v);b.onclick=()=>cb(v);t.append(b)}host.append(t)}
 document.addEventListener('pointerdown',e=>{document.querySelectorAll('.dw-composition-stage').forEach(stage=>{if(!stage.contains(e.target)){let tip=stage.querySelector('.dw-tip');if(tip){tip.textContent='区画にマウスを重ねるか、指でなぞると銘柄情報を表示します。';tip.disabled=true;tip.hidden=false}}})});
 function composition(h,mode,cb,get=s=>dwAmount(s,mode),portfolio=false){let d=el('section','','metric'),a=h.map(s=>({s,v:get(s),type:sensitivity(s)})).filter(x=>Number.isFinite(x.v)&&x.v>0),total=a.reduce((n,x)=>n+x.v,0);d.append(el('h3','銘柄構成比'),el('small','保有銘柄ごとの構成割合','dw-widget-desc'));if(!portfolio)dwSwitch(d,mode,v=>{dashBasis=v;replaceChart(v)});let colorMode=localStorage.getItem("dw-composition-color")==="industry"?"industry":"sensitivity";dwSwitch(d,colorMode,v=>{localStorage.setItem("dw-composition-color",v);replaceChart(mode)},[["sensitivity","景気感応度"],["industry","業種別"]]);function replaceChart(next){let top=d.getBoundingClientRect().top,oldY=window.scrollY;let n=portfolio?composition(h,next,cb,get,true):composition(h,next,cb);n.dataset.widget=d.dataset.widget||'composition';d.replaceWith(n);window.scrollTo(0,oldY+n.getBoundingClientRect().top-top)}if(!total){d.append(el('p','集計データなし'));return d}let svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 320 320');svg.style.cssText='width:100%;max-width:430px;display:block;margin:0 auto;flex:none;touch-action:none';let stage=el('div','','dw-composition-stage');let tip=el('button','区画にマウスを重ねるか、指でなぞると銘柄情報を表示します。','dw-tip dw-tip-link'),selected=null;tip.type='button';tip.disabled=true;tip.hidden=false;tip.onclick=()=>{if(selected)openRankStock(selected.code)};let legend=el('div','','dw-composition-legend');function show(x){selected=x.s;tip.replaceChildren(el('strong',x.s.code+' '+x.s.name),el('p',sectorOf(x.s)+' / '+x.type),el('p',`${yen(x.v)}円 / 構成比 ${fmt(x.v/total*100)}%`),el('small',`評価額 ${x.s.price>0?yen(x.s.price*x.s.qty):'未取得'}円・取得額 ${yen(x.s.cost)}円・年間配当 ${basis(x.s)==null?'未取得':yen(basis(x.s)*x.s.qty)}円・取得利回り ${pct(basis(x.s),avg(x.s))}`));tip.append(el('span','›','dw-tip-arrow'));tip.disabled=false;tip.hidden=false}let right=0,left=0;let groups=colorMode==="industry"?[...new Set(a.map(x=>sectorOf(x.s)))].map(k=>[k,0,1]).sort((x,y)=>a.filter(z=>sectorOf(z.s)===y[0]).reduce((n,z)=>n+z.v,0)-a.filter(z=>sectorOf(z.s)===x[0]).reduce((n,z)=>n+z.v,0)): [['ディフェンシブ',145,1],['景気敏感',0,-1],['未分類',215,1]];for(let [type,hue,dir] of groups){let g=a.filter(x=>(colorMode==='industry'?sectorOf(x.s):x.type)===type).sort((x,y)=>y.v-x.v),sum=g.reduce((n,x)=>n+x.v,0);let l=el('span',`${type} ${fmt(sum/total*100)}%`);if(colorMode==='industry')l.style.color=pfColor(type);else l.dataset.kind=type;let item=el('div','','dw-legend-item'),dot=el('span','','dw-legend-dot');dot.style.background=colorMode==='industry'?pfColor(type):type==='ディフェンシブ'?'#72d5a0':type==='景気敏感'?'#ed7777':'#aab6c5';item.append(dot,el('span',type),el('span',fmt(sum/total*100)+'%'));if(colorMode!=='industry')item.dataset.kind=type;legend.append(item);for(let [i,x] of g.entries()){let start=dir===1?right:left,len=x.v/total*100,c=document.createElementNS(svg.namespaceURI,'circle');for(let [k,v] of Object.entries({cx:160,cy:160,r:105,fill:'none',stroke:colorMode==='industry'?pfColor(type):`hsl(${hue},${type==='未分類'?12:60}%,${30+40*(g.length>1?i/(g.length-1):0)}%)`,'stroke-width':90,pathLength:100,'stroke-dasharray':`${Math.max(.001,len-.10)} ${100-Math.max(.001,len-.10)}`,'stroke-dashoffset':-start,transform:dir===1?'rotate(-90 160 160)':'translate(320 0) scale(-1 1) rotate(-90 160 160)',tabindex:0}))c.setAttribute(k,v);c.style.cursor='pointer';c.onpointerenter=c.onfocus=()=>show(x);c.onclick=e=>{if(!dragged){show(x)}};c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(x)}};svg.append(c);if(dir===1)right+=len;else left+=len;}}let center=document.createElementNS(svg.namespaceURI,'text');center.setAttribute('x',160);center.setAttribute('y',166);center.setAttribute('text-anchor','middle');center.setAttribute('fill','currentColor');center.setAttribute('font-size','22');center.textContent=h.length+'銘柄';svg.append(center);let startPoint=null,dragged=false;svg.onpointerdown=e=>{startPoint=[e.clientX,e.clientY];dragged=false};svg.onpointercancel=()=>{dragged=true;startPoint=null};svg.onpointermove=e=>{if(startPoint&&Math.hypot(e.clientX-startPoint[0],e.clientY-startPoint[1])>8)dragged=true;if(e.pointerType==='touch'){let target=document.elementFromPoint(e.clientX,e.clientY);if(target?.tagName==='circle')target.onpointerenter?.()}};svg.onpointerup=()=>{startPoint=null};stage.append(svg,tip);d.append(stage,el('small','区画を選択すると銘柄情報を表示。情報欄を押すと詳細へ。'));if(colorMode==='industry'&&legend.children.length>6){let items=[...legend.children],toggle=el('button','全'+items.length+'業種を表示','dw-legend-toggle'),expanded=false;function update(){items.forEach((item,i)=>item.hidden=!expanded&&i>=6);toggle.textContent=expanded?'上位6業種のみ表示':'全'+items.length+'業種を表示';toggle.setAttribute('aria-expanded',String(expanded))}toggle.onclick=()=>{expanded=!expanded;update()};update();d.append(legend,toggle)}else d.append(legend);d.append(el('small',`集計 ${a.length}/${h.length}銘柄（ゼロ・未取得除外）。${portfolio?"":"配当は予想優先・実績補完。"}`));return d;}
-function dashDefs(){return [['goal','年間配当目標'],['industry','業種別構成'],['composition','銘柄構成比'],['top','配当金 Top20'],['yield','取得利回り分布'],['month','月別配当金'],['risk','景気変動耐性'],['grade','財務評価'],['policy','株主還元方針'],['target','目標価格']].concat([['analysis','分析メニュー'],['summary','保有資産・配当サマリー']])}
+// DW change analysis: pure, independent of the scoring criteria
+function dwSignals_(rows,financial){
+ const flags=[],known=[],n=Number.isFinite;
+ const series=[];
+ for(const row of (rows||[]).slice(0,4)){
+   const last=series.at(-1);
+   if(!row||!Number.isInteger(+row.year)||!row.year||(last&&(+last.year!==+row.year+1||last.basis!==row.basis)))break;
+   series.push(row);
+ }
+ const [a,b,c,d]=series;
+ const valid=(k,count)=>series.length>=count&&series.slice(0,count).every(x=>n(x[k]));
+ const add=(k,level,label)=>{known.push(k);if(level)flags.push({k,level,label})};
+ for(const [k,label] of [['eps','EPS'],['op','営業利益']]){
+   if((financial&&k==='op')||!valid(k,2))continue;
+   const loss=a[k]<0,drop=b[k]>0&&a[k]<=b[k]*.8;
+   add(k,loss?2:drop?1:0,label+(loss?(b[k]>=0?'が赤字転落':'が赤字継続'):'が前年比20%以上減少'));
+ }
+ if(valid('payout',1)&&a.payout>=0)add('payout',a.payout>1?2:a.payout>.7?1:0,a.payout>1?'配当性向100%超':'配当性向70%超');
+ if(!financial){
+   if(valid('cf',2))add('cf',a.cf<0?(b.cf<0?2:1):0,b.cf<0?'営業CFが2期以上連続マイナス':'営業CFがマイナス転落');
+   if(valid('fcf',2)){
+     const long=valid('fcf',3)&&c.fcf<0;
+     add('fcf',a.fcf<0&&b.fcf<0?(long?2:1):0,long?'フリーCFが3期以上連続マイナス':'フリーCFが2期連続マイナス');
+   }
+   if(valid('equity',2)){
+     const diff=b.equity-a.equity+1e-10;
+     add('equity',diff>=.10?2:diff>=.05?1:0,'自己資本比率が'+(diff>=.10?'10':'5')+'pt以上低下');
+   }
+ }
+ for(const [k,label] of [['roe','ROE'],['margin','営業利益率']]){
+   if((financial&&k==='margin')||!valid(k,2))continue;
+   add(k,a[k]<0?2:b[k]-a[k]+1e-10>=.03?1:0,label+(a[k]<0?(b[k]>=0?'がマイナス転落':'がマイナス継続'):'が3pt以上低下'));
+ }
+ if(valid('eps',4)&&valid('dividend',4)&&valid('payout',3)&&valid('cf',2)&&!financial){
+   const weak=d.eps>c.eps&&c.eps>b.eps&&b.eps>a.eps&&a.dividend>0&&a.dividend>=b.dividend&&b.dividend>=c.dividend&&c.dividend>=d.dividend&&a.payout>b.payout&&b.payout>c.payout&&a.cf<b.cf;
+   add('trend',weak?2:0,'配当継続性に注意');
+ }
+ flags.sort((x,y)=>y.level-x.level);
+ return {flags,known,series};
+}
+function dwForecastPoint_(f){
+ const g=f?.diagnostic?.fields||{},v=f?.dividend;
+ const date=f?.disclosureDate,period=f?.fiscalYear;
+ const iso=t=>typeof t==='string'&&/^\d{4}-\d\d-\d\d$/.test(t)&&Number.isFinite(Date.parse(t))&&new Date(t).toISOString().slice(0,10)===t;
+ if(!f||f.stale||!iso(period)||!iso(date)||!f.source)return null;
+ const quarter=Number(g.quarter);
+ const scope=quarter===4||/翌期通期予想/.test(g.forecast_period_note||'')?'next':
+  (quarter>=1&&quarter<=3||/当期通期予想/.test(g.forecast_period_note||''))?'current':'unknown';
+ const basis=g.forecast_share_basis,factor=g.forecast_split_adjustment_factor;
+ const validBasis=basis===null||basis==='post_split'||(basis==='pre_split'&&Number.isFinite(factor)&&factor>0&&f.dividendStatus==='adjustedAnnual');
+ const valid=Number.isFinite(v)&&v>=0&&['adjustedAnnual','annual'].includes(f.dividendStatus);
+ const special=Object.entries(g).some(([key,val])=>/special|commemorative/i.test(key)&&!!val||typeof val==='string'&&/記念配当|特別配当/.test(val));
+ return {period,date,scope,basis,factor:factor??null,validBasis,special,value:valid?v:null,source:f.source,status:f.dividendStatus};
+}
+function dwTrackForecast_(old,item){
+ const a=dwForecastPoint_(old),b=dwForecastPoint_(item);
+ const history=Array.isArray(old?.changes)?old.changes.slice(0,6):[];
+ item.changes=history;item.baseline=old?.baseline||a;
+ if(!b){item.review=old&&item.dividend==null?'予想の未定・撤回・欠損を要確認':'対象期・開示日・出典を確認できません';return}
+ const prev=item.baseline;
+ if(!prev){item.baseline=b;if(b.value===null)item.review='配当予想を確認できません';else if(old&&old.dividend==null)item.review='新規予想か要確認';return}
+ if(b.date<prev.date){item.review='前回より古い開示';return}
+ if(prev.period!==b.period||prev.scope!==b.scope){item.review='対象期が変更されたため比較保留';item.baseline=b;return}
+ const uncertain=prev.scope==='unknown'||!prev.validBasis||!b.validBasis||prev.basis!==b.basis||prev.factor!==b.factor||prev.special||b.special||prev.source!==b.source;
+ if(prev.value===b.value){item.baseline=b;if(b.value===null)item.review='配当予想を確認できません';else if(old?.review&&old.disclosureDate===b.date)item.review=old.review;return}
+ if(b.date===prev.date||uncertain||prev.value===null||b.value===null||prev.status!==b.status){
+   item.review=b.value===null?'予想の撤回・未定・欠損を要確認':prev.value===null?'新規予想か要確認':b.date===prev.date?'同一開示日の値変更':'株式分割・臨時配当・出典を要確認';
+   if(b.value!==null&&b.date>prev.date)item.baseline=b;
+   return;
+ }
+ const type=b.value>prev.value?'up':'down';
+ const event={type,date:b.date,period:b.period,scope:b.scope,before:prev.value,after:b.value,from:prev.date,
+   label:b.value===0?'無配予想への変更':type==='up'?'年間配当予想の増額':'年間配当予想の減額'};
+ item.baseline=b;item.changes=[event,...history].slice(0,6);
+ return type;
+}
+function changesFor(s){
+ const financial=/銀行|保険|金融|証券|先物/.test(sectorOf(s));
+ const r=dwSignals_(s.fin?.rows,financial);
+ const fc=s.fc||{},history=fc.changes||[],last=history[0];
+ const parts=[];
+ const add=(l,t)=>parts.push({l,t});
+ if(fc.review)add(3,fc.review);
+ if(last)add(last.type==='up'?1:4,last.date+'　'+last.label+'　'+last.before+' → '+last.after+'円');
+ for(const f of r.flags)add(f.level===2?4:2,f.label);
+ if(s.fin?.recovery)add(1,'財務リスク解消の記録');
+ parts.sort((a,b)=>b.l-a.l);
+ return {s,financial,r,history,parts};
+}
+function changeStocks(list){
+ return list.filter(s=>(s.hold||s.watch)&&!isETF(s)).map(changesFor).sort((a,b)=>(b.parts[0]?.l||0)-(a.parts[0]?.l||0));
+}
+function changeRow(item){
+ const {s,parts}=item;
+ const b=el('button','','dw-change-row');
+ b.append(el('strong',s.code+' '+s.name+'　'+(s.hold?'保有':'検討')));
+ if(parts.length){
+   const {t,l}=parts[0];
+   b.append(el('span',t+(parts.length>1?'　ほか'+(parts.length-1)+'件':''),'tone'+l));
+ }else b.append(el('small',item.r.known.length?'該当なし・財務判定 '+item.r.known.length+'項目':'比較データ不足'));
+ b.onclick=()=>changeDetail(item);return b;
+}
+function changeCard(d){
+ const stocks=changeStocks(data).filter(x=>x.s.hold);
+ const active=stocks.filter(x=>x.parts.length);
+ d.append(el('strong',active.length+' 銘柄に記録あり　／　保有 '+stocks.length+' 銘柄'));
+ for(const x of active.slice(0,3))d.append(changeRow(x));
+ const b=el('button','検討銘柄も見る・通知設定');b.onclick=showChanges;d.append(b);
+}
+function changeDetail(item){
+ const {s,financial,r,history,parts}=item;
+ const d=simpleDialog(s.code+' '+s.name);
+ const labels={eps:'EPS',op:'営業利益',roe:'ROE',margin:'営業利益率',equity:'自己資本比率',payout:'配当性向',cf:'営業CF',fcf:'フリーCF',trend:'配当継続性',dividend:'年間配当実績'};
+ for(const {t,l} of parts)d.append(el('p',t,'tone'+l));
+ if(s.fin?.recovery)d.append(el('small','解消項目　'+s.fin.recovery.keys.map(k=>labels[k]).join('・')+'　'+jst(s.fin.recovery.at)));
+ d.append(el('h3','年間配当予想の変更'),el('small','総額ベース。普通配当の変更かどうかは開示資料で確認してください。'));
+ if(!history.length)d.append(el('p','比較可能な変更記録なし'));
+ for(const h of history)d.append(el('p',h.period+(h.scope==='next'?' 決算短信の翌期予想':' 期の予想')+' ｜ '+h.from+' → '+h.date+'　'+h.before+'円 → '+h.after+'円'));
+ d.append(el('h3','財務実績の推移'));
+ if(r.flags.some(x=>x.k==='trend'))d.append(el('p','EPSが3年連続で減少する一方、配当は維持または増額。配当性向が2年連続で上昇し、営業CFも前年を下回っています。'));
+ if(financial)d.append(el('small','金融業はEPS・ROE・配当性向を判定します。'));
+ const series=[...r.series].reverse();
+ d.append(el('p',series.map(y=>y.year+'年期').join(' → ')||'財務データ未取得'));
+ for(const [key,title] of Object.entries(labels)){
+   if(key==='trend'||(financial&&!['eps','roe','payout','dividend'].includes(key)))continue;
+   const percent=['roe','margin','equity','payout'].includes(key),money=['eps','dividend'].includes(key);
+   const values=series.map(row=>Number.isFinite(row[key])?(row[key]*(percent?100:money?1:1e-6)).toLocaleString('ja-JP',{maximumFractionDigits:3}):'—');
+   const line=el('section','','dw-change-line');
+   line.append(el('small',title+'（'+(percent?'%':money?'円':'百万円')+'）'+(key!=='dividend'&&!r.known.includes(key)?'　未判定':'')),el('strong',values.join(' → ')||'—'));
+   d.append(line);
+ }
+ d.append(el('p','財務取得　'+(s.fin?.asOf?jst(s.fin.asOf):'記録なし')),el('p','予想取得　'+(s.fc?.asOf?jst(s.fc.asOf):'記録なし')));
+ if(s.fc?.stale||s.finError)d.append(el('p','取得失敗のため過去の記録を表示しています。','tone2'));
+}
+async function showChanges(){
+ if(location.hash==='#changes')history.replaceState(null,'',location.pathname+location.search);
+ document.getElementById('dwChanges')?.remove();
+ const d=simpleDialog('保有・検討銘柄の変化');d.id='dwChanges';
+ const prefs=el('button','通知設定'),info=el('small','端末の記録を表示中'),select=el('select'),box=el('div');
+ prefs.onclick=changeSettings;select.setAttribute('aria-label','表示対象');
+ for(const label of ['記録あり','保有のみ','検討のみ','全銘柄・未判定含む'])select.append(el('option',label));
+ d.append(prefs,el('p','年間配当の直近の変更と財務実績の警戒項目を表示します。14指標の点数は変わりません。'),info,select,box);
+ let stocks=changeStocks(data);
+ function draw(){
+   box.replaceChildren();
+   const i=select.selectedIndex;
+   const list=stocks.filter(x=>i===3||x.parts.length&&(i===0||(i===1?x.s.hold:!x.s.hold)));
+   box.append(el('p',list.length+' 銘柄'));
+   for(const item of list)box.append(changeRow(item));
+ }
+ select.onchange=draw;draw();
+ try{
+   const {stocks:cached}=await closePost('changes');if(!cached)throw Error();
+   stocks=changeStocks(data.map(s=>{
+     const other=cached[s.code],out={...s};
+     for(const k of ['fc','fin'])if(other?.[k]&&(!s[k]?.asOf||Date.parse(other[k].asOf)>=Date.parse(s[k].asOf)))out[k]={...s[k],...other[k]};
+     return out;
+   }));
+   info.textContent='端末とクラウドの新しい方を表示中（保存データは変更しません）';draw();
+ }catch(_){info.textContent='クラウドを確認できないため端末の記録を表示中'}
+}
+async function changeSettings(){
+ const d=simpleDialog('変化の通知設定'),msg=el('p','この端末のみ。登録状況を確認中…');
+ d.append(msg);
+ try{
+   const device=localStorage.getItem('dw-push-id');
+   const r=await closePost('changePrefs',{device});if(!Number.isInteger(r.mask))throw Error();
+   msg.textContent='財務・予想の更新時に判定します。通知を切っても記録は残ります。';
+   const boxes=[];
+   for(const name of ['配当予想の増額','減額・無配','財務 警戒','財務 注意','財務リスク解消']){
+     const line=el('section','','dw-change-toggle');line.append(el('strong',name));
+     for(const type of ['保有','検討']){
+       const label=el('label'),b=el('input');b.type='checkbox';b.checked=!!(r.mask&(1<<boxes.length));boxes.push(b);label.append(b,el('span',type));line.append(label);
+     }
+     d.append(line);
+   }
+   const save=el('button','設定を保存'),result=el('p');d.append(save,result);
+   save.onclick=async()=>{
+     const mask=boxes.reduce((a,b,i)=>b.checked?a|(1<<i):a,0);
+     save.disabled=true;boxes.forEach(b=>b.disabled=true);
+     try{const out=await closePost('changeSet',{device,mask});if(out.mask!==mask)throw Error();result.textContent='保存しました'}
+     catch(_){result.textContent='保存できませんでした'}
+     finally{save.disabled=false;boxes.forEach(b=>b.disabled=false)}
+   };
+ }catch(e){msg.textContent=e.message==='unregistered'?'設定でこの端末の目安到達通知をONにしてください。':'接続先と端末の通知登録を確認してください。'}
+}
+// DW Zenith
+var zenCache,zenSource;
+function zenActive(r){
+ const p=r?.policy;
+ return !expired218(p?.current)&&!r?.failure&&!r?.delayed&&p?.status==='published'&&p.current&&Date.now()-r.fetched<864000000?p.current:null;
+}
+function zenNotes(p){
+ return Array.isArray(p?.qualitativePolicies)?p.qualitativePolicies.filter(x=>x&&typeof x==='object'):[];
+}
+function zenDoeQuotes(p){
+ if(p?.doe!=null)return [];
+ return [...new Set(zenNotes(p).map(i=>i.quote).filter(q=>typeof q==='string'&&/DOE|自己資本配当率|株主資本配当率/i.test(q.normalize('NFKC'))))];
+}
+function zenCondition(p){
+ return p?.progressivePolicy==='explicit'&&zenNotes(p).some(i=>i.kind==='progressive'&&i.commitmentLevel==='conditional')?'（条件付き）':'';
+}
+function zenProgress(p){
+ return ({explicit:'明示あり',not_stated:'明示なし',withdrawn:'取りやめ'})[p?.progressivePolicy]||'未確認';
+}
+function zenValue(o,yen=false){
+ if(!o||typeof o!=='object')return '';
+ const val=n=>typeof n==='number'&&Number.isFinite(n)&&n>=0&&(yen||n<=1)?Number((n*(yen?1:100)).toFixed(5))+(yen?'円':'%'):'';
+ if(yen&&o.currency&&o.currency!=='JPY')return '';
+ const lo=val(o.rangeLow??o.min??o.lower),hi=val(o.rangeHigh??o.max??o.upper);
+ const n=lo&&hi?lo+'〜'+hi:val(yen?(o.amountYen??o.yen??(o.currency==='JPY'?o.amount:null)):o.value);
+ const label=({floor:'下限',ceiling:'上限',target:'目標',guide:'目安',guideline:'目安',range:'範囲'})[o.targetKind??o.kind??o.type];
+ if((lo||hi)&&(!lo||!hi||Number.parseFloat(lo)>Number.parseFloat(hi)))return '';
+ if(o.targetKind&&!label)return '';
+ return n?(label?label+' ':'')+(yen&&o.basis==='annual'?'年間':'')+n+(o.qualifier==='at_least'?'以上':o.qualifier?'（条件は詳細参照）':''):'';
+}
+function zenSummary(r){
+ if(r?.failure)return r.failure+' ・ 再確認が必要';
+ if(r?.delayed)return '開示反映待ち';
+ if(!r?.policy)return '未取得';
+ if(expired218(r.policy.current))return '期間終了・更新確認';
+ if(Date.now()-r.fetched>=864000000)return '取得から10日以上';
+ const p=r.policy;
+ if(p.status==='published')return p.current?'累進配当 '+zenProgress(p.current)+zenCondition(p.current):(p.scheduled?.length?'予定のみ':'現行方針を確認できず');
+ return ({not_stated:'配当方針の記載なし',pending_review:'確認中',not_collected:'未収集'})[p.status]||'未確認';
+}
+function zenEffective(s){
+ const m=s.policyInfo||{},r=zenSource===localStorage.getItem('dw-api')?zenCache?.get(String(s.code)):null;
+ if(!r?.policy)return m;
+ const p=zenActive(r);
+ return {progressive:p?zenProgress(p):zenSummary(r),doe:p?zenValue(p.doe):'',checked:p?(p.verifiedAt||r.policy.lastVerifiedAt||'').slice(0,10):''};
+}
+function zenButton(code){
+ const b=el('button',code?'ZENITH Code｜配当方針を見る':'配当方針の自動取得 ・ ZENITH Code','zen-btn');
+ b.type='button';b.onclick=e=>{e.stopPropagation();zenOpen(code)};return b;
+}
+function zenFiscal(v){
+ const m=/^(\d{4})-(0[1-9]|1[0-2])$/.exec(v);
+ return m?m[1]+'年'+Number(m[2])+'月期':'';
+}
+function policyRule218(c){
+ const labels={doe:'DOE',payout_ratio:'配当性向',total_return_ratio:'総還元性向',dividend_floor:'最低配当'};
+ const parts=Array.isArray(c?.operands)?c.operands.map(x=>labels[x]):[];
+ if(parts.length<2||parts.some(x=>typeof x!=='string'))return '複合条件は原文確認';
+ const names=parts.join('と');
+ if(c.relation==='and')return names+'を併記（両指標を参照）';
+ if(['higher_of','lower_of'].includes(c.relation))return names+'から算出した配当額のうち'+(c.relation==='higher_of'?'高い方':'低い方');
+ return '複合条件は原文確認'
+}
+function expired218(p){
+ const t=p?.effectiveTo,now=new Date(Date.now()+32400000).toISOString();
+ if(/^\d{4}-\d\d-\d\d$/.test(t?.date))return t.date<now.slice(0,10);
+ return /^\d{4}-(0[1-9]|1[012])$/.test(t?.fiscalPeriod)&&t.fiscalPeriod<now.slice(0,7)
+}
+function flags218(row){
+ const r=row.third,p=r?.policy?.current,ok=!!zenActive(r)&&!expired218(p);
+ return [true,!!r,ok&&p.progressivePolicy==='explicit',ok&&!!zenValue(p.doe),ok&&!!p.dividendFloor,ok&&!!p.conditions,!!r?.policy?.scheduled?.length,!!r&&(!ok||zenDoeQuotes(p).length>0||!!(p.dividendFloor&&(!p.dividendFloor.splitBasis||!p.dividendFloor.perShareBasis))||!!(p.conditions&&policyRule218(p.conditions).includes('確認')))]
+}
+function thirdCard218(r){
+ const box=el('details','','zen-panel'),p=r.policy;
+ const label=expired218(p.current)?'期間終了・更新確認':zenSummary(r);
+ const title=el('summary','三次判定 · '+label+(p.scheduled?.length?' ｜ 予定あり':''));
+ title.style='cursor:pointer;color:#8ce2c1;padding:10px 0;font-weight:600';
+ box.append(title,el('small','取得 '+jst(r.fetched)+' ｜ 数値は会社方針。実績とは別に表示'));
+ if(p.current)box.append(zenPolicyCard(p.current,expired218(p.current)?'終了した対象期':'API掲載の現行方針'));
+ for(const next of p.scheduled||[])box.append(zenPolicyCard(next,'適用予定'));
+ return box
+}
+function zenPolicyCard(p,title){
+ const box=el('section','','zen-box');
+ box.append(el('h3',title),el('strong','累進配当　'+zenProgress(p)+zenCondition(p),'zen-green'));
+ for(const [label,k] of [['DOE','doe'],['配当性向','payoutRatio'],['総還元性向','totalReturnRatio'],['最低配当','dividendFloor']]){
+  const v=p[k];box.append(el('div',label+'　'+(zenValue(v,k==='dividendFloor')||(v?'詳細を確認':'未確認'))));
+  if(k==='dividendFloor'&&v&&(!v.perShareBasis||!v.splitBasis))box.append(el('small','単位・株式分割の基準を原資料で確認','zen-warn'));
+  if(v?.definition)box.append(el('small','定義　'+v.definition));
+  if(k==='dividendFloor'&&v?.basis&&v.basis!=='annual')box.append(el('small','対象期間　'+v.basis));
+
+ }
+ const quotes=zenDoeQuotes(p);
+ if(quotes.length){
+  box.append(el('strong','DOEの記載あり ・ 数値は集計外','zen-warn'));
+  for(const q of quotes)box.append(el('p',q));
+ }
+ const period=o=>[...new Set([zenFiscal(o?.fiscalPeriod),o?.date,o?.textJa||o?.text].filter(Boolean))].join(' / ')||'未確認';
+ box.append(el('p','適用期　'+period(p.effectiveFrom)+' 〜 '+period(p.effectiveTo)));
+ if(p.summaryJa)box.append(el('p',p.summaryJa));
+ for(const item of zenNotes(p)){
+  if(!item.quote||quotes.includes(item.quote))continue;
+  const d=el('details');
+  d.append(el('summary',(item.kindLabelJa||'方針の根拠')+(item.commitmentLevel==='conditional'?'（条件付き）':'')),el('p',item.quote));
+  box.append(d);
+ }
+ if(p.conditions&&Object.keys(p.conditions).length)box.append(el('strong',policyRule218(p.conditions),'zen-warn'),el('p',p.conditions.quote||'根拠・定義の詳細を確認'));
+ if(p.verifiedAt)box.append(el('small','原資料の確認　'+jst(p.verifiedAt)));
+ const src=p.source;
+ if(src){
+  box.append(el('p',typeof src==='string'?src:(src.titleJa||src.title||src.documentTitle||(src.kind==='edinet_yuho'?'有価証券報告書':'出典'))+' '+(src.publishedAt||src.date||'')+' '+(src.page?'p.'+src.page:'')));
+  if(src.docId)box.append(el('small',[zenFiscal(src.fiscalPeriod),src.docId].filter(Boolean).join(' ・ ')));
+  if(typeof src.url==='string'&&/^https:\/\//i.test(src.url)){
+   const a=el('a','原資料を開く','zen-green');a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';box.append(a);
+  }
+ }
+ const raw=el('details');raw.append(el('summary','根拠・定義・出典の詳細'),el('pre',JSON.stringify(p,null,2)));box.append(raw);return box;
+}
+function zenField(k,v){
+ if(k==='progressivePolicy')return zenProgress({progressivePolicy:v});
+ if(k==='commitment')return ({conditional:'条件付き',explicit:'明示',target_or_effort:'目標・努力'})[v]||v;
+ if(k==='effectiveFrom'||k==='effectiveTo')return [zenFiscal(v.fiscalPeriod),v.date,v.text].filter(Boolean).join(' / ');
+ return zenValue(v,k==='dividendFloor')||'詳細を確認';
+}
+function zenHistory(host,r){
+ if(!r.history?.length)return;
+ const names={progressivePolicy:'累進配当',commitment:'累進配当の条件',doe:'DOE',payoutRatio:'配当性向',totalReturnRatio:'総還元性向',dividendFloor:'最低配当',effectiveFrom:'適用開始',effectiveTo:'適用終了'};
+ const section=el('section','','zen-box');
+ section.append(el('h3','変更履歴'),el('small','日付は検出日時です。原資料の公表日と異なる場合があります。'));
+ for(const h of r.history){
+  section.append(el('strong',jst(h.at),'zen-green'));
+  for(const c of h.changes){
+   const b=zenField(c.k,c.before),a=zenField(c.k,c.after);
+   section.append(el('div',names[c.k]+'　'+(a===b?'条件の変更あり':b+' → '+a)));
+   const det=el('details');det.append(el('summary','比較元 '+jst(c.from)),el('pre',JSON.stringify({変更前:c.before,変更後:c.after},null,2)));section.append(det);
+  }
+ }
+ host.append(section);
+}
+function zenManual(host,r,m){
+ const p=zenActive(r);
+ const box=el('details','','zen-box');
+ box.append(el('summary','手入力と取得内容を比較'));
+ for(const [k,name,a] of [['progressive','累進配当',p&&zenProgress(p)+zenCondition(p)],['doe','DOE',zenValue(p?.doe)],['payout','配当性向',zenValue(p?.payoutRatio)],['minimum','最低配当',zenValue(p?.dividendFloor,true)]]){
+  const b=String(m[k]||'').trim();
+  box.append(el('strong',name),el('div','手入力　'+(b||'未入力')),el('div','取得値　'+(a||'未確認')));
+  if(b&&a&&b!==a)box.append(el('small','表記に差があります','zen-warn'));
+ }
+ const raw=el('details');raw.append(el('summary','手入力の全記録'),el('pre',JSON.stringify(m,null,2)));box.append(raw);host.append(box);
+}
+function zenDetail(host,r,manual){
+ host.append(el('h3',r.code+'　'+r.name),el('strong',zenSummary(r),r.failure?'zen-warn':'zen-green'));
+ zenHistory(host,r);
+ if(r.policy?.status==='published'&&!r.policy.current&&!r.policy.scheduled?.length)host.append(el('p','現行・予定ともデータが空です。公式IRで確認してください。累進配当の明示なしには集計しません。','zen-warn'));
+ if(r.fetched)host.append(el('small','取得　'+jst(r.fetched)));
+ if(r.policy?.lastVerifiedAt)host.append(el('small','最終確認　'+jst(r.policy.lastVerifiedAt)));
+ if(r.policy?.current)host.append(zenPolicyCard(r.policy.current,zenActive(r)?'現行方針':'前回取得分 ・ 要確認'));
+ for(const p of r.policy?.scheduled||[])host.append(zenPolicyCard(p,'適用予定 ・ 現行集計の対象外'));
+ if(manual)zenManual(host,r,manual);
+}
+function zenList(host,rows,open,changed=false){
+ const filters=el('select'),list=el('div'),query=el('input');
+ query.placeholder='コード・銘柄名で検索';query.setAttribute('aria-label','銘柄検索');
+ filters.setAttribute('aria-label','配当方針の絞り込み');
+ const choices=[['すべて',()=>true],['保有',r=>r.held],['検討',r=>!r.held],['累進配当明示',r=>zenProgress(zenActive(r))==='明示あり'],['DOEあり',r=>!!zenValue(zenActive(r)?.doe)],['DOEの記載を確認',r=>zenDoeQuotes(zenActive(r)).length],['適用予定あり',r=>r.policy?.scheduled?.length],['要確認・未取得',r=>!zenActive(r)],['変更履歴あり',r=>r.history?.length]];
+ for(const [k,f] of choices)filters.append(el('option',k+'　'+rows.filter(f).length+'件'));
+ if(changed)filters.selectedIndex=choices.length-1;
+ function draw(){
+  list.replaceChildren();
+  for(const r of rows.filter(choices[filters.selectedIndex][1]).filter(x=>(x.code+x.name).includes(query.value||''))){
+   const b=el('button','','zen-row'),p=zenActive(r);
+   b.append(el('strong',r.code+' '+r.name+'　'+(r.held?'保有':'検討')),el('span',zenSummary(r),r.failure?'zen-warn':'zen-green'),
+    el('small',[r.history?.length?'変更検出 '+jst(r.history[0].at):'',zenDoeQuotes(p).length?'DOEの記載あり ・ 要確認':'',zenValue(p?.doe)&&'DOE '+zenValue(p.doe),zenValue(p?.payoutRatio)&&'配当性向 '+zenValue(p.payoutRatio),r.policy?.scheduled?.length?'予定あり':'',p?.conditions&&Object.keys(p.conditions).length?'条件あり':''].filter(Boolean).join('　')));
+   b.onclick=()=>open(r);list.append(b);
+  }
+  if(!list.children.length)list.append(el('p','該当する銘柄はありません'));
+ }
+ filters.onchange=query.oninput=draw;host.append(filters,query,list);draw();
+}
+function zenRemember(res,source){
+ if(!Array.isArray(res.rows)||source!==localStorage.getItem('dw-api'))throw Error('接続先とAPIのデプロイを確認してください');
+ zenCache=new Map(res.rows.map(r=>[r.code,r]));zenSource=source;
+}
+async function zenPreferences(){
+ const d=simpleDialog('配当方針の変更通知'),device=localStorage.getItem('dw-push-id'),msg=el('p','確認中…');
+ d.append(msg);
+ try{
+  if(!device)throw Error();
+  const {mask}=await closePost('zenPrefs',{device});
+  if(!Number.isInteger(mask))throw Error();
+  msg.textContent='この端末で受け取る通知を選択してください。初回取得・未確認の値・適用予定だけの変更は通知しません。';
+  const checks=['保有銘柄','検討銘柄'].map((name,i)=>{
+   const label=el('label',name,'zen-row'),input=el('input');input.type='checkbox';input.checked=!!(mask&(1<<i));label.prepend(input);d.append(label);return input;
+  });
+  const save=el('button','保存','zen-btn');d.append(save);
+  save.onclick=async()=>{
+   save.disabled=true;
+   try{
+    const m=Number(checks[0].checked)+2*Number(checks[1].checked);
+    const out=await closePost('zenSet',{device,mask:m});
+    if(out.mask!==m)throw Error();
+    msg.textContent='この端末の設定を保存しました';
+   }catch(_){msg.textContent='設定を保存できませんでした'}finally{save.disabled=false}
+  };
+ }catch(_){msg.textContent='サイトの通知登録と、Apps Script の接続を確認してください。'}
+}
+async function zenOpen(code,changed=false){
+ if(location.hash==='#zen')history.replaceState(null,'',location.pathname+location.search);
+ const d=simpleDialog('配当方針 ｜ ZENITH Code'),host=el('div','','zen-panel'),source=localStorage.getItem('dw-api');
+ d.append(host);
+ async function load(update){
+  host.replaceChildren(el('p','確認中…'));
+  try{
+   const res=await closePost(update?'zenRefresh':'zenRead',code?{code:String(code)}:{});
+   zenRemember(res,source);
+   host.replaceChildren(el('small','同期済みの個別株 ・ 本日 '+res.used+' / 100 件（UTC）'));
+   if(res.note)host.append(el('p',res.note,'zen-warn'));
+   if(res.until)host.append(el('p','再試行は '+jst(res.until)+' 以降'));
+   const r=zenCache.get(String(code));
+   if(res.configured&&!res.until&&(!code||r)){
+    const b=el('button',code?'この銘柄を再取得':'未取得・更新対象を最大4件取得','zen-btn');
+    b.onclick=()=>load(true);host.append(b);
+   }
+   host.append(el('small','TDnet由来の情報は開示後24時間、前の方針が表示される場合があります。手入力は別に保存します。'));
+   if(code){
+    if(r)zenDetail(host,r,data.find(s=>String(s.code)===r.code)?.policyInfo);
+    else host.append(el('p','同期状況と対象銘柄を確認してください'));
+    }else{
+    const pref=el('button','変更通知の設定','zen-btn');pref.onclick=zenPreferences;host.append(pref);
+    zenList(host,res.rows.sort((a,b)=>(b.history?.[0]?.at||0)-(a.history?.[0]?.at||0)),r=>zenOpen(r.code),changed);
+   }
+   if(tab==='home'){renderDash();dashWidgets();}
+  }catch(e){host.replaceChildren(el('p',e.message))}
+ }
+ await load(false);
+}
+function dwOpenNew(){
+ if(location.hash==='#screen')history.replaceState(null,'',location.pathname+location.search);
+ const b=screenButton();b.openNew=true;b.onclick()
+}
+function screenButton(){
+ const b=el('button','銘柄スクリーニング');
+ b.onclick=()=>{
+  const d=simpleDialog('銘柄スクリーニング'),host=el('div'),reload=el('button','結果を再読込');
+  d.classList.add('dwWide');d.append(reload,host);
+  reload.onclick=async()=>{
+   reload.disabled=true;host.textContent='保存済みの結果を確認中…';
+   try{
+    const device=localStorage.getItem('dw-push-id'),result=await closePost('screenRead',{device});
+    result.openNew=!!b.openNew;b.openNew=false;
+    screenUI(host,result,data,x=>{
+     if(data.some(s=>s.code===x.code&&(s.hold||s.watch))||!confirm(x.name+' を検討銘柄に追加しますか？'))return;
+     const old=data.find(s=>s.code===x.code);
+     if(old)old.watch=true;else data.push({code:x.code,name:x.name,watch:true,hold:false,sector:dwSector(x.sector)});
+     tab='watch';rankStock=x.code;$('search').value='';$('sort').value='code';save();d.close();return true;
+    },(mode,fields)=>closePost(mode,{device,...fields}));
+   }catch(_){host.textContent='結果を読み込めません。接続設定とAPIを確認してください。'}
+   finally{reload.disabled=false}
+  };reload.onclick();
+ };return b;
+}
+function dwSector(code){
+ const a='0050水産・農林業 1050鉱業 2050建設業 3050食料品 3100繊維製品 3150パルプ・紙 3200化学 3250医薬品 3300石油・石炭製品 3350ゴム製品 3400ガラス・土石製品 3450鉄鋼 3500非鉄金属 3550金属製品 3600機械 3650電気機器 3700輸送用機器 3750精密機器 3800その他製品 4050電気・ガス業 5050陸運業 5100海運業 5150空運業 5200倉庫・運輸関連業 5250情報・通信業 6050卸売業 6100小売業 7050銀行業 7100証券、商品先物取引業 7150保険業 7200その他金融業 8050不動産業 9050サービス業'.split(' ');
+ return a.find(v=>v.slice(0,4)===String(code).padStart(4,'0'))?.slice(4)||code||'';
+}
+function dwCriteria(x,g,t){
+ if(!x.got)return [3,'一覧に銘柄あり・指標未取得'];
+ const bad=[],missing=[];
+ function check(k,label,cond){if(!Number.isFinite(x[k]))missing.push(label);else if(!cond(x[k]))bad.push(label)}
+ check('roe','ROE',v=>v*100+1e-9>=t[0]);
+ check('per','PER',v=>v>0&&v<=t[1]);
+ check('progressiveDividendYears','非減配',v=>v>=t[2]);
+ if(g){check('dividendCagr5y','配当成長率',v=>v>0&&v*100+1e-9>=t[3]);check('epsCagr5y','EPS成長率',v=>v>0&&v*100+1e-9>=t[4]);if(t[5]>0)check('dividendYield','利回り',v=>v*100+1e-9>=t[5])}
+ else{check('dividendYield','利回り',v=>v*100+1e-9>=t[3]);check('pbr','PBR',v=>v>0&&v<=t[4])}
+ return [bad.length?2:missing.length?1:0,[bad.length?'未達 '+bad.join('・'):'',missing.length?'不足 '+missing.join('・'):''].filter(Boolean).join(' ／ ')];
+}
+function dwScanDefaults(){return [[8,15,5,3.5,1.5],[8,20,5,0,0,0]]}
+function dwScanValid(c){return Array.isArray(c)&&c.length===2&&c.every((a,i)=>Array.isArray(a)&&a.length===5+i&&a.every(v=>Number.isFinite(v)&&v>=0&&v<=100000)&&Number.isInteger(a[2])&&a[1]>0&&(i||a[4]>0))}
+function dwScanEval(x,m,c){
+ const h=dwCriteria(x,0,c[0]),g=dwCriteria(x,1,c[1]);
+ if(m<2)return m?g:h;
+ if(!x.got)return h;
+ if(m===3)return h[0]===0||g[0]===0?[0,'']:[Math.min(h[0],g[0]),'高配当 '+h[1]+' ／ 増配 '+g[1]];
+ return [Math.max(h[0],g[0]),[h[1]?'高配当 '+h[1]:'',g[1]?'増配 '+g[1]:''].filter(Boolean).join(' ／ ')]
+}
+function dwScanNew(x,prev,m,c){
+ if(!prev||!x.got)return false;
+ if(m===3)return dwScanNew(x,prev,0,c)||dwScanNew(x,prev,1,c);
+ return dwScanEval(x,m,c)[0]===0&&dwScanEval({...prev,got:true},m,c)[0]===2
+}
+function dwYield221(x,threshold){
+ const m=x.market||{},price=m.price,ok=Number.isFinite;
+ const eps=String(x.values[4]||'').match(/→(\d+(?:\.\d+)?)円$/);
+ const payout=String(x.values[3]||'').match(/^(\d+(?:\.\d+)?)%$/);
+ const valid=ok(price)&&price>0;
+ const actual=valid&&eps&&payout&&+eps[1]>0?+eps[1]*+payout[1]/price:null;
+ const api=ok(m.dividendYield)?100*m.dividendYield:null;
+ const e=x.ir,ordinary=valid&&ok(e?.ordinary)?100*e.ordinary/price:null;
+ const fmt=n=>ok(n)?n.toFixed(2)+'%':'—';
+ const amount=n=>n.toLocaleString('ja-JP',{maximumFractionDigits:4})+'円';
+ const below=ok(actual)&&actual+1e-9<threshold;
+ const gap=ok(api)&&ok(actual)?api-actual:null;
+ const parts=e?'普通 '+amount(e.ordinary)+' ／ 特別 '+amount(e.special)+' ／ 記念 '+amount(e.commemorative)+'\n'+e.fy+'期・'+e.date+' 公表':'普通・特別・記念の内訳は未確認';
+ return {below,split:below&&ok(api)&&api+1e-9>=threshold,parts,lines:[
+  {label:'実績換算利回り',limit:'概算・参考',value:actual,text:fmt(actual),dir:0,check:below},
+  {label:'差（API − 換算）',limit:'ポイント',value:gap,text:ok(gap)?(gap>=.005?'+':'')+(Math.abs(gap)<.005?'0.00':gap.toFixed(2))+'pt':'—',dir:0},
+  {label:'普通配当利回り',limit:'確認済み内訳',value:ordinary,text:fmt(ordinary),dir:0}
+ ]};
+}
+function dwMetrics220(x,rules){
+ const [h,g]=rules,m=x.market||{},valid=Number.isFinite;
+ const items=[];
+ function add(k,label,unit,dir,ok,limit){
+  const n=m[k],pct=unit==='%';
+  const value=valid(n)?(pct?n*100:n):null;
+  const text=value===null?'—':value.toLocaleString('ja-JP',{maximumFractionDigits:unit==='円'?4:2})+unit+(k==='progressiveDividendYears'&&m.capped?'以上':'');
+  items.push({label,text,value,dir,fail:value!==null&&ok&&!ok(value),limit});
+ }
+ const min=v=>w=>w+1e-9>=v,positive=v=>w=>w>0&&min(v)(w);
+ add('price','株価','円',0);
+ const y=Math.max(h[3],g[5]);
+ add('dividendYield','API利回り','%',1,min(y),y+'%以上');
+ add('per','PER','倍',-1,v=>v>0&&v<=Math.min(h[1],g[1]),'0超〜'+Math.min(h[1],g[1])+'倍');
+ add('pbr','PBR','倍',-1,v=>v>0&&v<=h[4],'0超〜'+h[4]+'倍');
+ const roe=Math.max(h[0],g[0]),yrs=Math.max(h[2],g[2]);
+ add('roe','ROE','%',1,min(roe),roe+'%以上');
+ add('progressiveDividendYears','非減配年数','年',1,min(yrs),yrs+'年以上');
+ add('dividendCagr5y','配当成長率 5年','%',1,positive(g[3]),g[3]?g[3]+'%以上':'0%超');
+ add('epsCagr5y','EPS成長率 5年','%',1,positive(g[4]),g[4]?g[4]+'%以上':'0%超');
+ ['自己資本比率','営業利益率','ROIC','配当性向実績','調整EPS','営業CF黒字'].forEach((label,j)=>{
+  const text=x.values[j]||'—',v=parseFloat(text);
+  items.push({label,text,value:j<4&&valid(v)?v:null,dir:j<3?1:0,limit:['40%以上','8%以上','6%以上','30〜60%','5年前 → 直近','直近5期'][j],fail:x.market?.quality?.tests?.[j]?.[2]===false})
+ });
+ return items
+}
+function mountDWCompare(root,rows,opt={}){
+ const rules=opt.rules||[[8,15,5,3.5,1.5],[8,20,5,0,0,0]];
+ const threshold=rules[0][3];
+ rows=rows.map(x=>{
+  const y=dwYield221(x,threshold),metrics=dwMetrics220(x,rules);
+  metrics.splice(2,0,...y.lines);
+  return {...x,metrics,y,flags:[...x.flags,...(y.split?[6]:[]),...(x.ir?[7]:[])]}
+ });
+ function parts(x){
+  const div=make('div',x.y.parts,'part221');
+  if(x.ir){const a=make('a','内訳の出典 ↗');a.href=x.ir.url;a.target='_blank';a.rel='noopener noreferrer';div.append(a)}
+  return div
+ }
+ function source(x){if(!/^https:\/\//i.test(x.url))return null;const l=make('a','根拠資料 ↗');l.href=x.url;l.target='_blank';l.rel='noopener noreferrer';return l}
+ function account(x){
+  const div=make('div','','acct'),info=opt.account(x);
+  div.append(make('strong',info.label),make('small',info.score));
+  if(info.add){const b=make('button','＋ 検討に追加');b.onclick=()=>{if(info.add())draw()};div.append(b)}
+  return div
+ }
+ const make=(tag,value='',cls='')=>{const a=document.createElement(tag);a.textContent=value;a.className=cls;return a};
+ root.replaceChildren();root.classList.add('dw219');
+ const q=make('input'),s=make('select'),f=make('select'),status=make('p'),box=make('div','','dw219cards'),bar=make('div','','dw219bar'),chosen=new Set(),compare=make('button','選択を比較'),reset=make('button','解除');
+ q.placeholder='銘柄名・コード';q.type='search';
+ const sortKeys=[-1,1,2,3,4,5,6,7,8,9,10,11,12,13,14];
+ for(const j of sortKeys)s.append(make('option',j<0?'コード順':rows[0].metrics[j].label+([5,6,14].includes(j)?'が低い順':'が高い順')));
+ for(const v of ['全銘柄','累進明示','DOE数値あり','複合条件あり','適用予定あり','要確認','API達成・換算未達','内訳確認済み'])f.append(make('option',v));
+ let focus=false;
+ function draw(){
+  box.replaceChildren();
+  const list=rows.filter(x=>focus?chosen.has(x.code):(!f.selectedIndex||x.flags.includes(f.selectedIndex))&&(x.code+x.name).toLowerCase().includes(q.value.trim().toLowerCase()));
+  const i=sortKeys[s.selectedIndex];
+  list.sort((a,b)=>{
+   if(i>=0){const u=a.metrics[i].value,v=b.metrics[i].value;
+    if((u===null)!==(v===null))return u===null?1:-1;
+    if(u!==v)return ([5,6,14].includes(i)?1:-1)*(u-v)}
+   return a.code.localeCompare(b.code)
+  });
+  status.textContent=list.length+'社を表示　｜　比較 '+chosen.size+'/3社';
+  compare.textContent=focus?'一覧に戻る':'選択を比較';compare.disabled=!focus&&chosen.size<2;
+  q.disabled=f.disabled=focus;reset.disabled=!chosen.size;
+  if(!list.length)box.append(make('p','対象がありません。検索・絞り込みを確認してください。'));
+  if(focus){
+   const wrap=make('div','','dw219scroll'),table=make('table');
+   table.style.minWidth=(125+list.length*185)+'px';
+   function line(label,texts,tag='td',hint='',classes=[]){
+    const tr=make('tr'),title=make('th',label);
+    if(hint)title.append(make('small',hint));
+    tr.append(title);
+    texts.forEach((v,j)=>{const cell=make(tag,'',classes[j]||'');if(typeof v==='string')cell.textContent=v;else cell.append(v);tr.append(cell)});
+    table.append(tr)
+   }
+   line('比較項目',list.map(x=>x.code+'\n'+x.name),'th');
+   if(opt.account)line('登録・評価',list.map(account));
+   line('決算期',list.map(x=>x.fy));
+   list[0].metrics.forEach(({label,dir,limit},j)=>{
+    const a=list.map(x=>x.metrics[j]),vs=a.filter(t=>t.value!==null&&!t.fail).map(t=>t.value*dir);
+    const best=dir&&new Set(vs).size>1?Math.max(...vs):null;
+    line(label,a.map(t=>t.text),'td',limit,a.map(t=>'num '+(t.check?'check221':t.fail?'miss':t.value!==null&&t.value*dir===best?'lead':'')))
+   });
+   line('年間配当内訳',list.map(parts));line('配当方針',list.map(x=>x.policy));line('補足',list.map(x=>x.note||'—'));
+   line('出典',list.map(x=>source(x)||'—'));
+   wrap.append(table);box.append(wrap);return
+  }
+  for(const x of list){
+   const card=make('article'),b=make('button',chosen.has(x.code)?'✓ 比較中':'＋ 比較');
+   b.setAttribute('aria-pressed',String(chosen.has(x.code)));b.disabled=!chosen.has(x.code)&&chosen.size===3;
+   b.onclick=()=>{if(chosen.has(x.code))chosen.delete(x.code);else if(chosen.size<3)chosen.add(x.code);draw()};
+   card.append(b,make('small',x.code+'　/　'+x.fy+'期'),make('h3',x.name));
+   if(opt.account)card.append(account(x));
+   x.metrics.forEach(t=>{const v=make('div','','dw219row');v.append(make('span',t.label),make('b',t.text,t.check?'check221':t.fail?'miss':''));card.append(v)});
+   card.append(parts(x));card.append(make('p',x.policy,'dw219policy'));
+   if(x.note)card.append(make('p',x.note));
+   const link=source(x);if(link)card.append(link);
+   box.append(card)
+  }
+ }
+ q.oninput=s.onchange=f.onchange=draw;compare.onclick=()=>{focus=!focus;draw()};reset.onclick=()=>{focus=false;chosen.clear();draw()};
+ const summary=make('div','','summary221');
+ const n=rows.filter(x=>x.y.split).length,known=rows.filter(x=>x.y.lines[0].value!==null).length;
+ summary.append(make('strong','高配当基準 '+threshold+'%　｜　API達成・換算未達 '+n+'社　／　実績換算可能 '+known+'社'),
+ make('p','API利回りは予想・実績の区分未確認。特別・記念配当を含む場合があります。実績換算は直近の調整EPS × 配当性向実績 ÷ 表示株価の概算です。橙の換算値は参考で、候補の選定には影響しません。'));
+ const doc=make('a','ZENITH Code の算出方法 ↗');doc.href='https://zenithcode.net/docs/screener';doc.target='_blank';doc.rel='noopener noreferrer';summary.append(doc);
+ bar.append(q,f,s,compare,reset);root.append(bar,status,summary,make('p','緑は比較内で基準を満たす最大値（PER・PBRは最小値）。橙は基準未達。— は未取得。成長率は年平均。一次指標は取得時点、財務は各決算期の実績です。','legend'),box);draw()
+}
+
+
+function compareLive219(rows){
+ return rows.filter(x=>x.quality?.status==='通過').map(x=>{
+ const r=x.third,p=r?.policy?.current,a=flags218(x),z=x.quality;
+ const notes=[];
+ if(p?.conditions)notes.push(policyRule218(p.conditions));
+ if(p?.dividendFloor)notes.push('最低配当 '+(zenValue(p.dividendFloor,true)||'要確認')+(!p.dividendFloor.perShareBasis||!p.dividendFloor.splitBasis?'（単位・分割基準要確認）':''));
+ if(p?.totalReturnRatio)notes.push('総還元性向 '+(zenValue(p.totalReturnRatio)||'要確認'));
+ if(p?.effectiveFrom||p?.effectiveTo)notes.push('適用 '+(zenFiscal(p?.effectiveFrom?.fiscalPeriod)||p?.effectiveFrom?.date||'不明')+'〜'+(zenFiscal(p?.effectiveTo?.fiscalPeriod)||p?.effectiveTo?.date||'不明'));
+ for(const v of r?.policy?.scheduled||[])notes.push('予定 '+(zenFiscal(v.effectiveFrom?.fiscalPeriod)||v.effectiveFrom?.date||'時期未確認')+' 累進'+zenProgress(v)+zenCondition(v)+' DOE '+(zenValue(v.doe)||'未取得'));
+ const policy=zenSummary(r)+(p?'　DOE '+(zenValue(p.doe)||(zenDoeQuotes(p).length?'引用のみ':'未取得'))+'　配当性向方針 '+(zenValue(p.payoutRatio)||'未取得'):'');
+ return {market:x,code:x.code,name:x.name,fy:z.fy,values:z.tests.map(t=>t[1]),policy,note:notes.join(' / '),url:p?.source?.url||'',flags:[a[2],a[3],a[5],a[6],a[7]||!r].flatMap((v,i)=>v?[i+1]:[])};
+ });
+}
+function screenUI(host,r,stocks,add,change){
+ host.className='dwScr';host.replaceChildren();
+ const rows=r.rows,p=r.progress,registered=new Set(stocks.filter(x=>x.watch||x.hold).map(x=>x.code));
+ host.append(el('small','ZENITH Code　国内普通株　'+(r.stamp?'取得完了 '+new Date(r.stamp).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo'})+' JST':'初回取得待ち')));
+ if(p||r.note)host.append(el('p',(r.note||'')+(p?'　'+p.got+' / '+p.total+' 件取得中。表示は前回分です。':'')));
+ if(!rows.length)return;
+ const candidates=compareLive219(rows);
+ for(const x of candidates){
+  const st=stocks.find(v=>v.code===x.code&&(v.hold||v.watch)),e=st?.dividendEvidence;
+  const v=st&&evidenceResult(st);
+  if(v?.ordinary!=null&&/^https:\/\//i.test(e.source)&&/^\d{4}-\d{2}-\d{2}$/.test(e.disclosureDate))
+   x.ir={...v,fy:String(e.fiscalYear).replace(/期$/,''),date:e.disclosureDate,url:e.source}
+ }
+ if(candidates.length){
+  const btn=el('button','二次通過 '+candidates.length+'社の実績と配当方針を比較');
+  btn.onclick=()=>{const dialog=simpleDialog('二次通過銘柄の比較'),container=el('div');dialog.classList.add('dwWide');dialog.append(el('small','元の絞り込みに関係なく、二次通過銘柄をすべて表示。2〜3社を選択して比較できます。調整EPSは5年前→直近。'),container);dialog.append(el('small','一次取得完了 '+new Date(r.stamp).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo'})+' JST。色は保存済み条件に基づきます。V1・V2は端末の登録データによる評価です。'));
+  mountDWCompare(container,candidates,{rules:r.rules,account:x=>{
+   const stock=stocks.find(v=>v.code===x.code&&(v.hold||v.watch));
+   if(!stock)return {label:'未登録',score:'V1・V2 未登録',add:()=>{if(add(x.market)===true){dialog.close();return true}}};
+   const a=finScore(stock),b=scoreV2(stock);
+   return {label:stock.hold?'保有中':'検討中',score:stock.fin?.rows?.length?'V1 '+a.pass+'/14（未判定 '+a.unknown+'） ／ V2 '+b.pass+'/12（未判定 '+b.unknown+'）':'V1・V2 財務未取得'}
+  }})};
+  host.append(btn)
+ }
+ const got=rows.filter(x=>x.got).length;
+ host.append(el('strong','取得 '+got.toLocaleString()+' / '+rows.length.toLocaleString()+' 社　未取得 '+(rows.length-got)+' 社'));
+ const form=el('div','','scGrid'),out=el('div'),fields=el('div','','scGrid');
+ function select(names){const s=el('select');for(const n of names)s.append(el('option',n));s.onchange=draw;return s}
+ const mode=select(['高配当候補','増配候補','両方に一致','いずれかに一致']),status=select(['条件一致','データ不足','条件未達','未取得','すべて']),sort=select(['利回り順','配当成長率順','PERが低い順']),sectors=[...new Set(rows.map(x=>dwSector(x.sector)).filter(Boolean))].sort(),sector=select(['全業種',...sectors]),q=el('input'),hide=el('input'),label=el('label','登録済みを除く ');
+ q.type='search';q.placeholder='会社名・コード';q.oninput=draw;hide.type='checkbox';hide.checked=true;hide.onchange=draw;label.append(hide);
+ form.append(mode,status,sort,sector,q,label);
+ const note=el('small'),inputs=[],rules=r.rules||dwScanDefaults(),draft=rules.map(a=>a.slice());
+ const only=el('input'),lbl=el('label','新規のみ '),panel=el('div','','scGrid'),save=el('button','条件を保存'),preset=el('button','増配の絞り込み例'),restore=el('button','初期条件に戻す'),msg=el('small'),push=el('button');
+ only.type='checkbox';only.checked=!!r.openNew;only.onchange=draw;lbl.append(only);form.append(lbl);
+ const levels=['二次判定すべて','通過','金融参考','未達','不足','未判定'],quality=select(levels);
+ const third=select(['三次判定すべて','方針照会済み','累進配当を明示','DOE数値あり','最低配当欄あり','複合条件あり','適用予定あり','更新・確認が必要']);
+ form.append(quality,third);
+ third.setAttribute('aria-label','三次判定');
+ const info=el('small','三次判定　'+(r.thirdNote||'未開始')+'。二次通過分の配当方針を表示します。終了期を過ぎた方針と取得から10日以上の方針は現行の絞り込みから除きます。二次判定　'+(r.qualityNote||'サンプル')+'。対象は取得時に両方の条件に一致した未登録銘柄です。金融は配当性向とEPSのみ参考判定。');
+ 
+ if(r.openNew)mode.selectedIndex=3;
+ function syncPush(){push.textContent=r.enabled?'新規通知をオフにする':'新規通知をオンにする'}
+ syncPush();
+ push.onclick=async()=>{
+  push.disabled=true;
+  try{
+   const result=await change('screenAlert',{enabled:!r.enabled});
+   r.enabled=result.enabled;syncPush();msg.textContent=r.enabled?'この端末で保存済み条件の新規候補を通知します。':'この端末の新規通知を停止しました。'
+  }catch(e){msg.textContent=r.eligible?'通知設定に失敗しました。再読込してください。':'この端末で先にプッシュ通知を登録してください。'}finally{push.disabled=false}
+ };
+ save.onclick=async()=>{
+  if(!dwScanValid(draft)){msg.textContent='入力を確認してください';return}
+  const values=draft.map(a=>a.slice());save.disabled=true;
+  try{
+   const result=await change('screenSave',{rules:values,base:rules});
+   if(!dwScanValid(result.rules))throw Error();
+   rules.splice(0,2,...result.rules);msg.textContent=r.demo?'デモ用にこのブラウザに保存しました。':'両方の判定条件を保存しました。同期先の全端末と次回の通知に適用します。'
+  }catch(e){msg.textContent='保存できません。別端末の更新がないか再読込してください。'}finally{save.disabled=false}
+ };
+ preset.onclick=()=>{draft[1]=[10,20,5,5,5,2];mode.selectedIndex=1;reset();msg.textContent='増配の絞り込み例を適用しました。未保存です。'};
+ restore.onclick=()=>{draft.splice(0,2,...dwScanDefaults());reset();msg.textContent='両方の条件を初期値に戻しました。未保存です。'};
+ panel.append(save,preset,restore);if(!r.demo)panel.append(push);
+ function reset(){
+  fields.replaceChildren();inputs.length=0;
+  const m=mode.selectedIndex;
+  for(const g of m<2?[m]:[0,1]){
+   const labels=['ROE 下限 %','PER 上限 倍','非減配 下限 年',...(g?['配当成長 下限 %','EPS成長 下限 %','利回り 下限 %']:['利回り 下限 %','PBR 上限 倍'])];
+   draft[g].forEach((v,i)=>{
+    const l=el('label',(g?'増配 · ':'高配 · ')+labels[i]),a=el('input');a.type='number';a.step=i===2?'1':'any';a.min=0;a.value=Number.isFinite(v)?String(v):'';a.oninput=()=>{draft[g][i]=a.value===''?NaN:Number(a.value);msg.textContent='条件は未保存です。';draw()};l.append(a);inputs.push(a);fields.append(l)
+   })
+  }
+  note.textContent='増配は配当・EPSの5年年平均成長率がともにプラス。利回り下限0で増配の利回り条件を解除。利回りには会社予想があれば予想を含みます。PER・ROEは通期。非減配は据え置きを含む実績です。';
+  status.selectedIndex=0;sort.selectedIndex=m===1?1:0;draw()
+ }
+ function draw(){
+  out.replaceChildren();
+  if(!dwScanValid(draft)){out.append(el('p','0～100000の範囲で、倍率は正の値、年数は整数で入力してください。'));return}
+  const count=[0,0,0,0],list=[],key=['dividendYield','dividendCagr5y','per'][sort.selectedIndex];
+  for(const x of rows){
+   if((hide.checked&&registered.has(x.code))||(sector.selectedIndex&&dwSector(x.sector)!==sectors[sector.selectedIndex-1])||!(x.code+x.name).toLowerCase().includes((q.value||'').trim().toLowerCase()))continue;
+   if(third.selectedIndex&&!flags218(x)[third.selectedIndex])continue;
+   if(quality.selectedIndex&&levels[quality.selectedIndex]!== (x.quality?.status||"未判定"))continue;
+   const fresh=dwScanNew(x,x.prev,mode.selectedIndex,draft);if(only.checked&&!fresh)continue;const [s,why]=dwScanEval(x,mode.selectedIndex,draft);count[s]++;
+   if(status.selectedIndex===4||s===status.selectedIndex)list.push({x,s,why,fresh});
+  }
+  const score=x=>Number.isFinite(x[key])?(key==='per'?1:-1)*x[key]:Infinity;
+  list.sort((a,b)=>score(a.x)-score(b.x)||a.x.code.localeCompare(b.x.code));
+  const nums=el('div','','scNum');
+  ['一致','不足','未達','未取得'].forEach((v,i)=>{const b=el('button',v+' '+count[i]);b.onclick=()=>{status.selectedIndex=i;draw()};nums.append(b)});out.append(nums);
+  if(!list.length)out.append(el('p','表示対象はありません。条件や登録済みの除外設定を確認してください。'));
+  let start=0;
+  function more(){
+   for(const {x,s,why,fresh} of list.slice(start,start+20)){
+    const card=el('article'),title=el('strong',(fresh?'NEW　':'')+x.code+'　'+x.name),pct=v=>Number.isFinite(v)?(100*v).toFixed(2)+'%':'—';
+    card.append(title,el('small',[dwSector(x.sector),x.market||x.exchange,registered.has(x.code)?'登録済み':''].filter(Boolean).join(' ・ ')));
+    if(x.got)card.append(el('div','API利回り（予想・実績の区分未確認） '+pct(x.dividendYield)+'　ROE '+pct(x.roe)+'　PER '+(x.per??'—')+'　PBR '+(x.pbr??'—')),el('div','非減配 '+(x.progressiveDividendYears==null?'—':x.progressiveDividendYears+'年'+(x.capped?'以上':''))+'　5年年平均　配当 '+pct(x.dividendCagr5y)+'　EPS '+pct(x.epsCagr5y)));
+    card.append(el('small',why||[!dwCriteria(x,0,draft[0])[0]?'高配当':'',!dwCriteria(x,1,draft[1])[0]?'増配':''].filter(Boolean).join(' ＋ ')+' 条件一致'));
+    if(x.quality){
+     const z=x.quality,box=el('details'),label=el('summary','二次判定 · '+z.status+'　'+(z.fy||'決算期不明')+'　詳細');
+     label.style='cursor:pointer;color:#90dcce;font-weight:600;padding:10px 0';
+     box.append(label);
+     for(const [name,v,result] of z.tests)box.append(el('div',(result===null?'？ 不足':result?'✓ 達成':'× 未達')+'　'+name+'　'+v));
+     box.append(el('small',z.fin?'金融参考　配当性向30〜60%・調整EPSが5年前の正値を上回る。':'自己資本40%以上・営業利益率8%以上・ROIC 6%以上・配当性向30〜60%・調整EPSが5年前の正値を上回る・営業CFが直近5期すべてプラス。'));
+     card.append(box);if(z.status==='通過')card.append(x.third?thirdCard218(x.third):el('small','三次判定　未取得'))
+    }else card.append(el('small','二次判定　未判定'));
+    if(!registered.has(x.code)&&x.got){const b=el('button','＋ 検討に追加');b.onclick=()=>{if(add(x)===true){registered.add(x.code);draw()}};card.append(b)}
+    out.append(card)
+   }
+   start+=20;if(start<list.length){const b=el('button','続きを表示　残り '+(list.length-start)+' 社');b.onclick=()=>{b.remove();more()};out.append(b)}
+  }more();
+ }
+ mode.onchange=reset;host.append(form,fields,note,panel,msg,info,el('small',r.prior?'前回 '+new Date(r.prior).toLocaleDateString('ja-JP',{timeZone:'Asia/Tokyo'})+' と同じ条件で比較。前回未達からの変化を新規とします。':'初回は比較用の記録のみ。新規判定は次回からです。'),el('small','保存対象は数値条件です。通知は高配当・増配の各条件で新たに該当したクラウド未登録銘柄をまとめます。'),out);reset();
+}
+
+function dashDefs(){return [['changes','保有銘柄の変化'],['goal','年間配当目標'],['industry','業種別構成'],['composition','銘柄構成比'],['top','配当金 Top20'],['yield','取得利回り分布'],['month','月別配当金'],['risk','景気変動耐性'],['grade','財務評価'],['policy','株主還元方針'],['target','目標価格']].concat([['analysis','分析メニュー'],['summary','保有資産・配当サマリー']])}
 function normalizeDash(v){let keys=dashDefs().map(x=>x[0]),defaults=['summary',...keys.filter(k=>k!=='summary')],order=Array.isArray(v?.order)?[...new Set(v.order.filter(k=>keys.includes(k)))]:[];return {order:[...order,...defaults.filter(k=>!order.includes(k))],hidden:Array.isArray(v?.hidden)?keys.filter(k=>v.hidden.includes(k)):[]}}
 function dashLayout(){let order,hidden;try{order=JSON.parse(localStorage.getItem('dw-dash-order'));hidden=JSON.parse(localStorage.getItem('dw-dash-hidden'))}catch{}return normalizeDash({order,hidden})}
 function putDash(v){v=normalizeDash(v);localStorage.setItem('dw-dash-order',JSON.stringify(v.order));localStorage.setItem('dw-dash-hidden',JSON.stringify(v.hidden))}
@@ -266,7 +1024,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tab==='home'&&!docu
 function dashGroupBars(d,groups){let max=Math.max(1,...groups.map(g=>g.members.length));for(const g of groups){let details=el('details','','dw-drill'),head=el('summary','','dw-drill-head'),track=el('div','','dw-bar-track'),fill=el('div','','dw-bar-fill');fill.style.width=(100*g.members.length/max)+'%';track.append(fill);head.append(el('span',g.label),track,el('small',g.members.length+'銘柄'),el('span','›','dw-drill-arrow'));if(g.members.length===1){let b=el('button','','dw-drill-head dw-single-drill');b.append(...head.childNodes);b.onclick=()=>openRankStock(g.members[0].s.code,g.tab||null);d.append(b);continue}details.append(head);details.open=dashGroupExpanded.has(g.id);details.ontoggle=()=>{if(!details.isConnected)return;if(details.open)dashGroupExpanded.add(g.id);else dashGroupExpanded.delete(g.id)};let list=el('div','','dw-drill-list');for(const m of g.members){let b=el('button','','dw-drill-stock');b.type='button';b.append(el('span',m.s.code+' '+m.s.name),el('strong',m.label),el('span','›'));b.onclick=()=>openRankStock(m.s.code,g.tab||null);list.append(b)}if(!g.members.length)list.append(el('small','該当銘柄なし'));details.append(list);d.append(details)}}
 function dashWidgets(){let h=data.filter(s=>s.hold),host=$('dash'),wrap=el('div','','dw-widgets'),div=h.reduce((n,s)=>n+(basis(s)??0)*s.qty,0),goal=Number(localStorage.getItem('dw-cal-goal'))||0;let defs=dashDefs(),hidden=dashLayout().hidden;let tools=el('div','','tools'),refreshBtn=el('button','株価更新'),settings=el('button','表示設定');refreshBtn.onclick=async()=>{refreshBtn.disabled=true;await refresh();refreshBtn.disabled=false;render()};settings.onclick=dashSettings;const hitsBtn=el('button','到達一覧');hitsBtn.onclick=hitList;
 const hint=el('small',closeBook.status&&closeBook.status!=='ok'?closeLabels[closeBook.status]:'');
-tools.append(refreshBtn,hitsBtn,settings,hint,el('small',h.some(s=>s.quoteDate)?'最新株価基準 '+jst(h.map(s=>s.quoteDate||'').sort().at(-1)):'株価基準日不明'));host.prepend(tools);function card(k,fn){if(hidden.includes(k))return;let d=el('section','','metric');d.append(el('h3',defs.find(x=>x[0]===k)[1]),el('small',({goal:'年間配当金と目標の進捗',industry:'保有銘柄の業種別割合',top:'年間配当金の多い銘柄',yield:'取得利回り別の銘柄数',month:'配当イベント月別の年間配当推計',grade:'既存の財務評価基準による集計',policy:'手入力登録済みの株主還元方針',target:'目標まで5%以内・到達銘柄'})[k],'dw-widget-desc'));fn(d);d.dataset.widget=k;wrap.append(d)}function bars(d,rows){let max=Math.max(1,...rows.map(x=>x[1]));for(let [n,v,s] of rows){let r=el('div','','dw-bar'),b=s?el('button',n):el('span',n);if(s)b.onclick=()=>openRankStock(s.code);let p=el('div','','dw-bar-track'),fill=el('div','','dw-bar-fill');fill.style.width=Math.max(0,Math.min(100,v/max*100))+'%';p.append(fill);r.append(b,p,el('small',yen(v)));d.append(r)}}card('goal',d=>{d.append(el('div',yen(div)+'円 / '+(goal?yen(goal)+'円':'目標未設定'),'value'),el('small','月平均 '+yen(div/12)+'円'));if(goal){let p=el('progress');p.max=goal;p.value=Math.min(goal,div);d.append(p,el('p',fmt(div/goal*100)+'% / 残り '+yen(Math.max(0,goal-div))+'円'))}let b=el('button','配当目標設定');b.onclick=()=>{tab='calendar';render()};d.append(b)});card('industry',d=>{dwSwitch(d,dashIndustry,v=>{dashIndustry=v;render()},[['value','評価額'],['forecast','配当金']]);let m=new Map();for(let s of h){let v=dwAmount(s,dashIndustry);if(v==null||v<0)continue;let k=sectorOf(s),a=m.get(k)||{v:0,members:[]};a.v+=v;a.members.push(s);m.set(k,a)}let arr=[...m].sort((a,b)=>b[1].v-a[1].v);d.append(pfPie(arr,arr.reduce((n,x)=>n+x[1].v,0),'dash-industry',s=>dwAmount(s,dashIndustry),dashIndustry))});if(!hidden.includes('composition')){let c=composition(h,dashBasis,v=>{dashBasis=v;render()});c.dataset.widget='composition';wrap.append(c)}card('top',d=>{d.classList.add('dw-top-card');let sel=el('select');for(let k of ['全業種',...new Set(h.map(sectorOf))]){let o=el('option',k);o.value=k;sel.append(o)}sel.value=dashFilter;sel.onchange=()=>{dashFilter=sel.value;render()};d.append(sel);let a=h.filter(s=>basis(s)!=null&&(dashFilter==='全業種'||sectorOf(s)===dashFilter)).sort((a,b)=>b.qty*basis(b)-a.qty*basis(a));bars(d,a.slice(0,20).map(s=>[s.code+' '+s.name,s.qty*basis(s),s]));d.append(el('small','上位5銘柄の全体配当比 '+(div?fmt(a.slice(0,5).reduce((n,s)=>n+s.qty*basis(s),0)/div*100)+'%':'—')))});card('yield',d=>{let bins=Array.from({length:13},()=>[]);for(let s of h)if(avg(s)>0&&basis(s)!=null){let i=Math.min(12,Math.max(0,Math.floor(200*basis(s)/avg(s))));bins[i].push({s,value:100*basis(s)/avg(s),label:pct(basis(s),avg(s))})}dashGroupBars(d,bins.map((members,i)=>({id:'yield:'+i,label:i===12?'6%以上':`${i/2}〜${(i+1)/2}%`,members:members.sort((a,b)=>b.value-a.value)})));d.append(el('small','単位：銘柄数。区分を押すと銘柄一覧を表示。'))});card('month',d=>{let m=Array(12).fill(0),un=0;for(let s of h){let v=basis(s);if(v==null)continue;let ev=calEvents(s),sum=ev.reduce((n,e)=>n+e.amount,0);if(!sum){un+=v*s.qty;continue}for(let e of ev)m[new Date(e.time*1000+9*3600000).getUTCMonth()]+=v*s.qty*e.amount/sum}bars(d,m.map((v,i)=>[i+1+'月',v]));d.append(el('small','配当イベント月で推計（入金月ではない）。未配分 '+yen(un)+'円'))});if(!hidden.includes('risk')){renderRisk(wrap,h);wrap.lastElementChild.dataset.widget='risk'}card('grade',d=>renderDashGrade(d,h));card('policy',d=>{let groups=el('div','','dw-policy-groups');for(let [label,stocks] of [['保有銘柄',h],['検討銘柄',data.filter(s=>s.watch&&!s.hold)]]){let group=el('section','','dw-policy-group');group.append(el('h4',label+'（'+stocks.length+'銘柄）'));groups.append(group);let bulk=el('button','一括登録');bulk.onclick=()=>batchDialog(label==='保有銘柄'?'hold':'watch');group.append(bulk);for(let [n,f] of [['調査完了',s=>batchStatus(s)===2],['未完了',s=>batchStatus(s)<2],['累進配当明示',s=>s.policyInfo?.progressive==='明示あり'],['DOE目標登録',s=>!dwPolicyUnknown(s.policyInfo?.doe)]]){let id=label+':'+n,matches=stocks.filter(f),count=matches.length,details=el('details','','dw-policy-list');details.open=policyExpanded.has(id);details.ontoggle=()=>{if(!details.isConnected)return;if(details.open)policyExpanded.add(id);else policyExpanded.delete(id)};let summary=el('summary','','dw-policy-summary'),head=el('div','','dw-widget-row'),rate=stocks.length?count/stocks.length*100:0;head.append(el('strong',n),el('strong',fmt(rate)+'%','dw-widget-number'),el('span','›','dw-widget-arrow'));let progress=el('progress');progress.max=100;progress.value=rate;summary.append(head,el('small',`${count}/${stocks.length}銘柄`),progress);if(count===1){let b=el('button','','dw-policy-summary dw-single-drill');b.append(...summary.childNodes);b.onclick=()=>openRankStock(matches[0].code,'配当');group.append(b);continue}details.append(summary);for(let s of matches){let b=el('button',s.code+' '+s.name);b.onclick=()=>openRankStock(s.code,'配当');details.append(b)}if(!count)details.append(el('small','該当銘柄なし'));group.append(details)}}d.append(groups);d.append(el('small','手入力登録情報のみ。未確認は採用なしと断定しません。'))});card('target',d=>{for(let s of data.filter(s=>(s.hold||s.watch)&&near(s)!=null&&near(s)<=5).sort((a,b)=>near(a)-near(b))){let b=el('button','','dw-widget-row dw-target-row'),name=el('span','','dw-widget-name');name.append(el('small',s.code),el('strong',s.name));b.append(name,el('strong',near(s)<=0?'到達':'接近 '+fmt(near(s))+'%',near(s)<=0?'positive dw-widget-number':'gold dw-widget-number'),el('span','›','dw-widget-arrow'));b.onclick=()=>openRankStock(s.code);d.append(b)}if(!d.querySelector('button'))d.append(el('small','該当銘柄なし'))});let summary=el('section','','dash-full');summary.dataset.widget='summary';for(let child of [...host.children])if(child!==tools)summary.append(child);if(!hidden.includes('summary'))wrap.append(summary);host.append(wrap)}
+tools.append(refreshBtn,hitsBtn,screenButton(),healthButton(),settings,hint,el('small',h.some(s=>s.quoteDate)?'最新株価基準 '+jst(h.map(s=>s.quoteDate||'').sort().at(-1)):'株価基準日不明'));host.prepend(tools);function card(k,fn){if(hidden.includes(k))return;let d=el('section','','metric');d.append(el('h3',defs.find(x=>x[0]===k)[1]),el('small',({changes:'配当予想の変更履歴・財務リスク（端末の記録）',goal:'年間配当金と目標の進捗',industry:'保有銘柄の業種別割合',top:'年間配当金の多い銘柄',yield:'取得利回り別の銘柄数',month:'配当イベント月別の年間配当推計',grade:'既存の財務評価基準による集計',policy:'手入力登録済みの株主還元方針',target:'目標まで5%以内・到達銘柄'})[k],'dw-widget-desc'));fn(d);d.dataset.widget=k;wrap.append(d)}function bars(d,rows){let max=Math.max(1,...rows.map(x=>x[1]));for(let [n,v,s] of rows){let r=el('div','','dw-bar'),b=s?el('button',n):el('span',n);if(s)b.onclick=()=>openRankStock(s.code);let p=el('div','','dw-bar-track'),fill=el('div','','dw-bar-fill');fill.style.width=Math.max(0,Math.min(100,v/max*100))+'%';p.append(fill);r.append(b,p,el('small',yen(v)));d.append(r)}}card('changes',changeCard);card('goal',d=>{d.append(el('div',yen(div)+'円 / '+(goal?yen(goal)+'円':'目標未設定'),'value'),el('small','月平均 '+yen(div/12)+'円'));if(goal){let p=el('progress');p.max=goal;p.value=Math.min(goal,div);d.append(p,el('p',fmt(div/goal*100)+'% / 残り '+yen(Math.max(0,goal-div))+'円'))}let b=el('button','配当目標設定');b.onclick=()=>{tab='calendar';render()};d.append(b)});card('industry',d=>{dwSwitch(d,dashIndustry,v=>{dashIndustry=v;render()},[['value','評価額'],['forecast','配当金']]);let m=new Map();for(let s of h){let v=dwAmount(s,dashIndustry);if(v==null||v<0)continue;let k=sectorOf(s),a=m.get(k)||{v:0,members:[]};a.v+=v;a.members.push(s);m.set(k,a)}let arr=[...m].sort((a,b)=>b[1].v-a[1].v);d.append(pfPie(arr,arr.reduce((n,x)=>n+x[1].v,0),'dash-industry',s=>dwAmount(s,dashIndustry),dashIndustry))});if(!hidden.includes('composition')){let c=composition(h,dashBasis,v=>{dashBasis=v;render()});c.dataset.widget='composition';wrap.append(c)}card('top',d=>{d.classList.add('dw-top-card');let sel=el('select');for(let k of ['全業種',...new Set(h.map(sectorOf))]){let o=el('option',k);o.value=k;sel.append(o)}sel.value=dashFilter;sel.onchange=()=>{dashFilter=sel.value;render()};d.append(sel);let a=h.filter(s=>basis(s)!=null&&(dashFilter==='全業種'||sectorOf(s)===dashFilter)).sort((a,b)=>b.qty*basis(b)-a.qty*basis(a));bars(d,a.slice(0,20).map(s=>[s.code+' '+s.name,s.qty*basis(s),s]));d.append(el('small','上位5銘柄の全体配当比 '+(div?fmt(a.slice(0,5).reduce((n,s)=>n+s.qty*basis(s),0)/div*100)+'%':'—')))});card('yield',d=>{let bins=Array.from({length:13},()=>[]);for(let s of h)if(avg(s)>0&&basis(s)!=null){let i=Math.min(12,Math.max(0,Math.floor(200*basis(s)/avg(s))));bins[i].push({s,value:100*basis(s)/avg(s),label:pct(basis(s),avg(s))})}dashGroupBars(d,bins.map((members,i)=>({id:'yield:'+i,label:i===12?'6%以上':`${i/2}〜${(i+1)/2}%`,members:members.sort((a,b)=>b.value-a.value)})));d.append(el('small','単位：銘柄数。区分を押すと銘柄一覧を表示。'))});card('month',d=>{let m=Array(12).fill(0),un=0;for(let s of h){let v=basis(s);if(v==null)continue;let ev=calEvents(s),sum=ev.reduce((n,e)=>n+e.amount,0);if(!sum){un+=v*s.qty;continue}for(let e of ev)m[new Date(e.time*1000+9*3600000).getUTCMonth()]+=v*s.qty*e.amount/sum}bars(d,m.map((v,i)=>[i+1+'月',v]));d.append(el('small','配当イベント月で推計（入金月ではない）。未配分 '+yen(un)+'円'))});if(!hidden.includes('risk')){renderRisk(wrap,h);wrap.lastElementChild.dataset.widget='risk'}card('grade',d=>renderDashGrade(d,h));card('policy',d=>{d.append(zenButton(),el('small','累進配当・DOEは取得済みの現行方針を優先。未取得は手入力を使用。要確認分は集計対象外。'));let groups=el('div','','dw-policy-groups');for(let [label,stocks] of [['保有銘柄',h],['検討銘柄',data.filter(s=>s.watch&&!s.hold)]]){let group=el('section','','dw-policy-group');group.append(el('h4',label+'（'+stocks.length+'銘柄）'));groups.append(group);let bulk=el('button','一括登録');bulk.onclick=()=>batchDialog(label==='保有銘柄'?'hold':'watch');group.append(bulk);for(let [n,f] of [['手入力完了',s=>batchStatus(s)===2],['手入力未完了',s=>batchStatus(s)<2],['累進配当明示',s=>zenEffective(s).progressive==='明示あり'],['DOE目標登録',s=>!dwPolicyUnknown(zenEffective(s).doe)]]){let id=label+':'+n,matches=stocks.filter(f),count=matches.length,details=el('details','','dw-policy-list');details.open=policyExpanded.has(id);details.ontoggle=()=>{if(!details.isConnected)return;if(details.open)policyExpanded.add(id);else policyExpanded.delete(id)};let summary=el('summary','','dw-policy-summary'),head=el('div','','dw-widget-row'),rate=stocks.length?count/stocks.length*100:0;head.append(el('strong',n),el('strong',fmt(rate)+'%','dw-widget-number'),el('span','›','dw-widget-arrow'));let progress=el('progress');progress.max=100;progress.value=rate;summary.append(head,el('small',`${count}/${stocks.length}銘柄`),progress);if(count===1){let b=el('button','','dw-policy-summary dw-single-drill');b.append(...summary.childNodes);b.onclick=()=>openRankStock(matches[0].code,'配当');group.append(b);continue}details.append(summary);for(let s of matches){let b=el('button',s.code+' '+s.name);b.onclick=()=>openRankStock(s.code,'配当');details.append(b)}if(!count)details.append(el('small','該当銘柄なし'));group.append(details)}}d.append(groups);d.append(el('small','手入力登録情報のみ。未確認は採用なしと断定しません。'))});card('target',d=>{for(let s of data.filter(s=>(s.hold||s.watch)&&near(s)!=null&&near(s)<=5).sort((a,b)=>near(a)-near(b))){let b=el('button','','dw-widget-row dw-target-row'),name=el('span','','dw-widget-name');name.append(el('small',s.code),el('strong',s.name));b.append(name,el('strong',near(s)<=0?'到達':'接近 '+fmt(near(s))+'%',near(s)<=0?'positive dw-widget-number':'gold dw-widget-number'),el('span','›','dw-widget-arrow'));b.onclick=()=>openRankStock(s.code);d.append(b)}if(!d.querySelector('button'))d.append(el('small','該当銘柄なし'))});let summary=el('section','','dash-full');summary.dataset.widget='summary';for(let child of [...host.children])if(child!==tools)summary.append(child);if(!hidden.includes('summary'))wrap.append(summary);host.append(wrap)}
 
 const riskTypes=['ディフェンシブ','景気敏感'];
 const riskAxes=['景気後退','金利上昇','インフレ'];
@@ -310,7 +1068,7 @@ function watchSet(p){localStorage.setItem('dw-watch-prefs',JSON.stringify({...wa
 function watchToolbar(list){holdToolbar(list,'watch');let t=el('div','','tools'),p=watchPrefs();for(let [key,label,values] of [['sector','業種',[...new Set(data.filter(s=>s.watch).map(sectorOf))].sort((a,b)=>a.localeCompare(b,'ja'))],['kind','景気感応度',['ディフェンシブ','景気敏感','未分類']]]){let sel=el('select');sel.setAttribute('aria-label',label);for(let v of ['',...values]){let o=el('option',v||label+'：すべて');o.value=v;sel.append(o)}sel.value=values.includes(p[key])?p[key]:'';sel.onchange=()=>watchSet({[key]:sel.value});t.append(sel)}list.append(t)}
 function watchRows(rows){let p=watchPrefs();return rows.filter(({s})=>s.watch&&(!p.sector||!data.some(x=>x.watch&&sectorOf(x)===p.sector)||sectorOf(s)===p.sector)&&(!p.kind||sensitivity(s)===p.kind))}
 function watchNear(s){if(!verifiedClose(s))return null;return s.price>0&&Number(s.purchaseTarget)>0?100*(s.price/Number(s.purchaseTarget)-1):null}
-function watchTable(list,rows){let p=watchPrefs(),i=Number.isInteger(p.i)&&p.i>=0&&p.i<17?p.i:0,dir=p.dir===-1?-1:1;let columns=['コード','銘柄名','業種','景気感応度','現在株価','目標購入単価','目標まで','1株年間配当','時価利回り（予想優先）','目標利回り','Ver.1.0','Ver.2.0','累進配当','DOE目標','最終確認日','実績時価利回り','予想時価利回り'];if(i>=columns.length)i=0;let ratio=(d,x)=>d!=null&&x>0?100*d/x:null;let items=rows.map(({s})=>{let d=basis(s),t=Number(s.purchaseTarget)>0?Number(s.purchaseTarget):null,q=s.price>0?Number(s.price):null,f=s.policyInfo||{};return {s,v:[s.code,s.name,sectorOf(s),sensitivity(s),q,t,watchNear(s),d,ratio(d,q),ratio(d,t),finScore(s).grade,scoreV2(s).grade,f.progressive||null,f.doe||null,f.checked||null,ratio(actual(s),q),ratio(forecast(s),q)]}});items.sort((a,b)=>{let x=a.v[i],y=b.v[i];if(x==null)return y==null?a.s.code.localeCompare(b.s.code):1;if(y==null)return -1;return dir*(typeof x==='number'&&typeof y==='number'?x-y:String(x).localeCompare(String(y),'ja',{numeric:true}))||a.s.code.localeCompare(b.s.code)});let wrap=el('div','','hold-table-wrap'),table=el('table','','hold-table'),head=el('thead'),hr=el('tr');columns.forEach((n,j)=>{let th=el('th'),b=el('button',n+(i===j?(dir===1?' ▲':' ▼'):''));b.onclick=()=>watchSet({i:j,dir:i===j?-dir:[7,8,9,15,16].includes(j)?-1:1});th.append(b);hr.append(th)});head.append(hr);table.append(head);let body=el('tbody');for(let {s,v} of items){let tr=el('tr');v.forEach((x,j)=>{let td=el('td');if(j===1){let b=el('button',s.name+(hasInvestmentMemo(s)?' 📝':''));b.onclick=()=>openRankStock(s.code);td.append(b)}else{td.textContent=x==null?'—':typeof x==='number'?(j===6?(x>0?'+':'')+x.toFixed(2)+'%':[8,9,15,16].includes(j)?x.toFixed(2)+'%':x.toLocaleString('ja-JP',{maximumFractionDigits:2})):x;if([2,3].includes(j))td.classList.add(sensitivity(s)==='ディフェンシブ'?'ht-def':sensitivity(s)==='景気敏感'?'ht-cyc':'ht-unknown');if(j===6&&x!=null)td.classList.add(x<=0?'positive':x<=5?'gold':'compact');if([8,9,15,16].includes(j)&&yieldClass(x))td.classList.add(yieldClass(x));}tr.append(td)});body.append(tr)}table.append(body);wrap.append(table);list.append(el('p',`表示 ${items.length} / ${data.filter(s=>s.watch).length}銘柄`),wrap);wrap.scrollLeft=Number(p.x)||0;wrap.onscroll=()=>{localStorage.setItem('dw-watch-prefs',JSON.stringify({...watchPrefs(),x:wrap.scrollLeft}))}}
+function watchTable(list,rows){let p=watchPrefs(),i=Number.isInteger(p.i)&&p.i>=0&&p.i<17?p.i:0,dir=p.dir===-1?-1:1;let columns=['コード','銘柄名','業種','景気感応度','現在株価','目標購入単価','目標まで','1株年間配当','時価利回り（予想優先）','目標利回り','Ver.1.0','Ver.2.0','累進配当','DOE目標','最終確認日','実績時価利回り','予想時価利回り'];if(i>=columns.length)i=0;let ratio=(d,x)=>d!=null&&x>0?100*d/x:null;let items=rows.map(({s})=>{let d=basis(s),t=Number(s.purchaseTarget)>0?Number(s.purchaseTarget):null,q=s.price>0?Number(s.price):null,f=zenEffective(s);return {s,v:[s.code,s.name,sectorOf(s),sensitivity(s),q,t,watchNear(s),d,ratio(d,q),ratio(d,t),finScore(s).grade,scoreV2(s).grade,f.progressive||null,f.doe||null,f.checked||null,ratio(actual(s),q),ratio(forecast(s),q)]}});items.sort((a,b)=>{let x=a.v[i],y=b.v[i];if(x==null)return y==null?a.s.code.localeCompare(b.s.code):1;if(y==null)return -1;return dir*(typeof x==='number'&&typeof y==='number'?x-y:String(x).localeCompare(String(y),'ja',{numeric:true}))||a.s.code.localeCompare(b.s.code)});let wrap=el('div','','hold-table-wrap'),table=el('table','','hold-table'),head=el('thead'),hr=el('tr');columns.forEach((n,j)=>{let th=el('th'),b=el('button',n+(i===j?(dir===1?' ▲':' ▼'):''));b.onclick=()=>watchSet({i:j,dir:i===j?-dir:[7,8,9,15,16].includes(j)?-1:1});th.append(b);hr.append(th)});head.append(hr);table.append(head);let body=el('tbody');for(let {s,v} of items){let tr=el('tr');v.forEach((x,j)=>{let td=el('td');if(j===1){let b=el('button',s.name+(hasInvestmentMemo(s)?' 📝':''));b.onclick=()=>openRankStock(s.code);td.append(b)}else{td.textContent=x==null?'—':typeof x==='number'?(j===6?(x>0?'+':'')+x.toFixed(2)+'%':[8,9,15,16].includes(j)?x.toFixed(2)+'%':x.toLocaleString('ja-JP',{maximumFractionDigits:2})):x;if([2,3].includes(j))td.classList.add(sensitivity(s)==='ディフェンシブ'?'ht-def':sensitivity(s)==='景気敏感'?'ht-cyc':'ht-unknown');if(j===6&&x!=null)td.classList.add(x<=0?'positive':x<=5?'gold':'compact');if([8,9,15,16].includes(j)&&yieldClass(x))td.classList.add(yieldClass(x));}tr.append(td)});body.append(tr)}table.append(body);wrap.append(table);list.append(el('p',`表示 ${items.length} / ${data.filter(s=>s.watch).length}銘柄`),wrap);wrap.scrollLeft=Number(p.x)||0;wrap.onscroll=()=>{localStorage.setItem('dw-watch-prefs',JSON.stringify({...watchPrefs(),x:wrap.scrollLeft}))}}
 function yieldClass(x){return x==null?'':x>=5?'ht-yield-high':x>=4?'ht-yield-mid':x>=3.5?'ht-yield-low':''}
 function holdingTable(list,rows){const all=data.filter(s=>s.hold),value=s=>s.price>0?s.qty*s.price:null,div=s=>basis(s)==null?null:s.qty*basis(s),sum=(a,f)=>a.reduce((n,s)=>n+(f(s)??0),0),total=sum(all,value),annual=sum(all,div),ratio=(a,b)=>a!=null&&b>0?100*a/b:null,sectorTotals={};for(let s of all)sectorTotals[sectorOf(s)]=(sectorTotals[sectorOf(s)]||0)+(value(s)??0);let limit=holdingLimit();const columns=['コード','銘柄名','業種','保有数','取得単価','購入額','株価','評価額','評価額割合','損益（%）','配当単価','配当金','配当割合','利回り（予想優先・時価）','利回り（予想優先・取得）','直近購入日','購入単価 / 損益','実績時価利回り','予想時価利回り','実績取得利回り','予想取得利回り','実績年間額（TTM換算）','予想年間額'];const groups=['base','base','base','base','cost','cost','value','value','value','profit','div','div','div','base','base','value','value','base','base','base','base','div','div'];let latest=s=>trades.filter(t=>t.code===s.code&&/買/.test(t.side)&&t.price>0).sort((a,b)=>new Date(b.date)-new Date(a.date))[0];let items=rows.map(({s})=>{let t=latest(s),v=value(s),d=basis(s),a=s.qty>0?s.cost/s.qty:null;return {s,t,v:[s.code,s.name,sectorOf(s),s.qty,a,s.cost,s.price>0?s.price:null,v,ratio(v,total),v!=null&&s.cost>0?100*(v/s.cost-1):null,d,div(s),ratio(div(s),annual),ratio(d,s.price),ratio(d,a),t?.date??null,t?.price??null,ratio(actual(s),s.price),ratio(forecast(s),s.price),ratio(actual(s),a),ratio(forecast(s),a),actual(s)==null?null:actual(s)*s.qty,forecast(s)==null?null:forecast(s)*s.qty]}});let {i,dir}=holdSort;items.sort((a,b)=>{let x=a.v[i],y=b.v[i];if(x==null)return y==null?0:1;if(y==null)return -1;return dir*(typeof x==='number'&&typeof y==='number'?x-y:i===15?new Date(x)-new Date(y):String(x).localeCompare(String(y),'ja'))||a.s.code.localeCompare(b.s.code)});let wrap=el('div','','hold-table-wrap'),table=el('table','','hold-table'),head=el('thead'),hr=el('tr');columns.forEach((n,j)=>{let th=el('th','','ht-'+groups[j]),b=el('button',n+(i===j?(dir===1?' ▲':' ▼'):''));b.onclick=()=>{holdSort={i:j,dir:i===j?-dir:([5,7,8,9,11,12,13,14,17,18,19,20,21,22].includes(j)?-1:1)};render()};th.append(b);hr.append(th)});head.append(hr);table.append(head);let body=el('tbody');let fmtN=x=>x==null?'—':Number(x).toLocaleString('ja-JP',{maximumFractionDigits:2}),fmtP=x=>x==null?'—':x.toFixed(2)+'%',signedP=x=>x==null?'—':(x>0?'+':'')+fmtP(x);for(let {s,t,v} of items){let tr=el('tr');v.forEach((x,j)=>{let td=el('td','','ht-'+groups[j]);if(j===1){let b=el('button',s.name+(hasInvestmentMemo(s)?' 📝':''));b.onclick=()=>openRankStock(s.code);td.append(b)}else if(j===2){td.textContent=x;td.classList.add(sensitivity(s)==='ディフェンシブ'?'ht-def':sensitivity(s)==='景気敏感'?'ht-cyc':'ht-unknown');td.append(el('small',fmtP(ratio(sectorTotals[x],total))))}else if(j===3){td.textContent=fmtN(x);if(s.accounts?.length)td.append(el('small',s.accounts.join(' / ')))}else if(j===16){td.textContent=fmtN(x);if(t&&s.price>0){let delta=s.price-t.price;td.append(el('small',(delta>0?'+':'')+fmtN(delta)+'円 ('+signedP(100*delta/t.price)+')',delta>=0?'positive':'negative'))}}else{td.textContent=j===9?signedP(x):[8,12,13,14,17,18,19,20].includes(j)?fmtP(x):[0,15].includes(j)?x??'—':fmtN(x);if(j===9&&x!=null)td.classList.add(x>=0?'positive':'negative');if(j===12&&x>limit)td.classList.add('ht-alert');if([13,14,17,18,19,20].includes(j)){let c=yieldClass(x);if(c)td.classList.add(c);}if(j===10&&x!=null&&forecast(s)==null)td.append(el('small','実績補完'))}tr.append(td)});body.append(tr)}table.append(body);let foot=el('tfoot'),fr=el('tr'),shown=items.map(x=>x.s),cost=sum(shown,s=>s.cost),val=sum(shown,value),knownCost=sum(shown.filter(s=>value(s)!=null),s=>s.cost),dv=sum(shown,div);let totals=['','合計（表示中）','',sum(shown,s=>s.qty),null,cost,null,val,ratio(val,total),knownCost>0?100*(val/knownCost-1):null,null,dv,ratio(dv,annual),ratio(dv,val),ratio(dv,cost),null,null,null,null,null,null,null,null];totals.forEach((x,j)=>fr.append(el('td',j===1?x:j===9?signedP(x):[8,12,13,14,17,18,19,20].includes(j)?fmtP(x):x==null||x===''?'':fmtN(x))));foot.append(fr);table.append(foot);wrap.append(table);list.append(el('p',`表示 ${items.length} / ${all.length}銘柄｜配当割合 ${limit}%超：${all.filter(s=>ratio(div(s),annual)>limit).length}銘柄`),wrap,el('small','割合は全保有銘柄の取得済み評価額・配当金を分母とします。株価未取得 '+all.filter(s=>value(s)==null).length+'銘柄、配当未取得 '+all.filter(s=>div(s)==null).length+'銘柄。合計利回りは欠損を含む参考値。配当は予想優先・実績補完。直近購入は登録約定履歴の買付。配当割合は設定目安超を強調。利回り：3.5%以上 薄黄／4%以上 黄／5%以上 オレンジ。'));wrap.scrollLeft=holdScroll.x;wrap.scrollTop=holdScroll.y;wrap.onscroll=()=>{holdScroll={x:wrap.scrollLeft,y:wrap.scrollTop}}}
 
@@ -370,7 +1128,7 @@ function apiURL(u){let url=new URL(u);if(url.protocol!=='https:'||url.hostname!=
 async function apiFetch(url){let r=await fetch(url,{cache:'no-store',referrerPolicy:'no-referrer'});if(!r.ok)throw Error('HTTP '+r.status);let j=await r.json();if(j.error)throw Error(j.error==='unauthorized'?'認証失敗：トークンを確認':j.error);return j;}
 function applyStatus(j){if(!Number.isFinite(j.remaining)||!Number.isFinite(j.used)||!Number.isFinite(j.estimated)||j.date!==quotaDay())throw Error('API管理応答が不正');apiState=j;finQuota=j.remaining;localStorage.setItem('dw-fin-quota',JSON.stringify({day:j.date,remaining:finQuota}));renderFinStatus();return j;}
 async function getStatus(official){let url=apiURL(localStorage.getItem('dw-api'));url.searchParams.set('mode',official===undefined?'status':'setUsage');if(official!==undefined)url.searchParams.set('officialUsed',official);return applyStatus(await apiFetch(url));}
-$('config').onclick=()=>{let d=el('dialog');d.style.width='min(94%,560px)';let u=el('input'),t=el('input'),n=el('input'),msg=el('p','未確認'),bar=el('progress');u.value=localStorage.getItem('dw-api')||'';u.type='url';t.type='password';t.value=localStorage.getItem('dw-token')||'';t.autocomplete='off';n.type='number';n.min=0;n.max=100;n.step=1;bar.max=100;bar.value=0;for(let x of [u,t,n,bar])x.style.width='100%';let saveBtn=el('button','保存・接続確認'),check=el('button','使用状況を更新'),correct=el('button','公式使用回数を反映'),close=el('button','閉じる');function show(j){bar.value=j.estimated;msg.textContent=`認証成功 / ${j.date} JST\n内部 ${j.used}/${j.internalLimit??"不明"}回・補正 ${j.offset}回\n公式推定 ${j.estimated}/${j.officialLimit??"不明"}回・追加取得可能 ${j.remaining}回`;msg.style.whiteSpace='pre-line';}async function run(fn){for(let b of [saveBtn,check,correct])b.disabled=true;try{show(await fn());}catch(e){msg.textContent=e.message;}finally{for(let b of [saveBtn,check,correct])b.disabled=false;}}saveBtn.onclick=()=>run(async()=>{let x=new URL(u.value.trim());if(x.protocol!=='https:'||x.hostname!=='script.google.com'||!x.pathname.endsWith('/exec'))throw Error('GASのHTTPS /exec URLを指定');if(!t.value.trim())throw Error('トークンを入力');x.search='';x.hash='';localStorage.setItem('dw-api',x.href);localStorage.setItem('dw-token',t.value.trim());autoTried.clear();return getStatus();});check.onclick=()=>run(()=>getStatus());correct.onclick=()=>run(()=>{if(n.value===''||!Number.isInteger(Number(n.value))||Number(n.value)<0||Number(n.value)>100)throw Error('0〜100の整数を入力');return getStatus(Number(n.value));});close.onclick=()=>d.close();d.onclose=()=>d.remove();let link=el('a','公式ダッシュボード');link.href='https://edinetdb.jp/developers/dashboard';link.target='_blank';link.rel='noopener noreferrer';d.append(el('h2','API・接続管理'),el('small','GAS URL'),u,el('small','専用アクセストークン（EDINETキーではありません）'),t,saveBtn,check,msg,bar,link,el('p','公式使用回数（手動補正）'),n,correct,el('p','トークンはこのブラウザに保存されます。共有・公開しないでください。'),close);document.body.append(d);d.showModal();};
+$('config').onclick=()=>{let d=el('dialog');d.style.width='min(94%,560px)';let u=el('input'),t=el('input'),n=el('input'),msg=el('p','未確認'),bar=el('progress');u.value=localStorage.getItem('dw-api')||'';u.type='url';t.type='password';t.value=localStorage.getItem('dw-token')||'';t.autocomplete='off';n.type='number';n.min=0;n.max=100;n.step=1;bar.max=100;bar.value=0;for(let x of [u,t,n,bar])x.style.width='100%';let saveBtn=el('button','保存・接続確認'),check=el('button','使用状況を更新'),correct=el('button','公式使用回数を反映'),close=el('button','閉じる');function show(j){bar.value=j.estimated;msg.textContent=`認証成功 / ${j.date} JST\n内部 ${j.used}/${j.internalLimit??"不明"}回・補正 ${j.offset}回\n公式推定 ${j.estimated}/${j.officialLimit??"不明"}回・追加取得可能 ${j.remaining}回`;msg.style.whiteSpace='pre-line';}async function run(fn){for(let b of [saveBtn,check,correct])b.disabled=true;try{show(await fn());}catch(e){msg.textContent=e.message;}finally{for(let b of [saveBtn,check,correct])b.disabled=false;}}saveBtn.onclick=()=>run(async()=>{let x=new URL(u.value.trim());if(x.protocol!=='https:'||x.hostname!=='script.google.com'||!x.pathname.endsWith('/exec'))throw Error('GASのHTTPS /exec URLを指定');if(!t.value.trim())throw Error('トークンを入力');x.search='';x.hash='';localStorage.setItem('dw-api',x.href);localStorage.setItem('dw-token',t.value.trim());autoTried.clear();return getStatus();});check.onclick=()=>run(()=>getStatus());correct.onclick=()=>run(()=>{if(n.value===''||!Number.isInteger(Number(n.value))||Number(n.value)<0||Number(n.value)>100)throw Error('0〜100の整数を入力');return getStatus(Number(n.value));});close.onclick=()=>d.close();d.onclose=()=>d.remove();let link=el('a','公式ダッシュボード');link.href='https://edinetdb.jp/developers/dashboard';link.target='_blank';link.rel='noopener noreferrer';d.append(el('h2','API・接続管理'),healthButton(),el('small','GAS URL'),u,el('small','専用アクセストークン（EDINETキーではありません）'),t,saveBtn,check,msg,bar,link,el('p','公式使用回数（手動補正）'),n,correct,el('p','トークンはこのブラウザに保存されます。共有・公開しないでください。'),close);document.body.append(d);d.showModal();};
 function stockRefreshUI(){const b=$("stockRefresh");b.disabled=$("refresh").disabled;const dates=data.filter(s=>s.hold||s.watch).map(s=>s.quoteDate).filter(v=>v&&Number.isFinite(Date.parse(v))).sort((a,b)=>Date.parse(a)-Date.parse(b));$("stockQuoteDate").textContent=dates.length?"最新株価基準 "+jst(dates.at(-1)):"株価基準日不明";}$("stockRefresh").onclick=async()=>{if($("refresh").disabled)return;if(cloudBusy){$("stockRefreshStatus").textContent="同期待機中：同期完了後に再試行してください";return;}$("stockRefreshStatus").textContent="株価更新中…";try{await refresh();$("stockRefreshStatus").textContent=$("status").textContent;}finally{stockRefreshUI();}};async function refreshDiv(auto=false){if(cloudBusy)return;if($('divrefresh').disabled)return;let u=localStorage.getItem('dw-api');if(!u)return alert('接続設定が必要です');let codes=[...new Set(data.filter(s=>(s.hold||s.watch)&&(!auto||!Number.isFinite(Date.parse(s.divAsOf))||Date.now()-Date.parse(s.divAsOf)>=intervals().div*86400000)).map(s=>s.code))];if(!codes.length)return;$('divrefresh').disabled=true;let n=0;try{for(let i=0;i<codes.length;i+=10){$('status').textContent='配当取得中 '+i+'/'+codes.length;let url=apiURL(u);url.searchParams.set('mode','dividends');url.searchParams.set('codes',codes.slice(i,i+10).join(','));let j=await apiFetch(url);if(!Array.isArray(j.dividends))throw Error('Apps Scriptの更新が必要です');for(let q of j.dividends){let s=data.find(x=>x.code===q.code);if(!s||!Array.isArray(q.events)||!Number.isFinite(Date.parse(q.asOf)))continue;s.divEvents=q.events.filter(x=>Number.isFinite(x.time)&&Number.isFinite(x.amount)&&x.amount>=0);s.divAsOf=q.asOf;n++}save()}$('status').textContent='配当更新 '+n+'/'+codes.length+'銘柄（失敗分は前回値保持）'}catch(e){$('status').textContent='配当更新 '+n+'/'+codes.length+'：'+e.message}finally{$('divrefresh').disabled=false}}
 $('divrefresh').onclick=()=>refreshDiv();$('search').oninput=render;$('sort').onchange=render;$('goalSetting').onclick=()=>{let v=prompt('年間配当目標（円）',Number(localStorage.getItem('dw-cal-goal'))||0);if(v===null||!v.trim())return;let n=Number(v);if(!Number.isFinite(n)||n<0)return alert('0以上の数値を入力');localStorage.setItem('dw-cal-goal',String(n));render()};$('rateSetting').onclick=()=>{let v=prompt('共通の下落率（%）',globalDrop());if(v===null)return;let n=Number(v);if(!(n>0&&n<100))return alert('0より大きく100未満を入力');localStorage.setItem('dw-drop',n);render()};$('refresh').onclick=refresh;
 
@@ -582,12 +1340,16 @@ setInterval(()=>{if(cloudPending&&!cloudBusy&&!cloudBlocked()&&!document.hidden)
 
 $('sectorConfig').onclick=sectorUI;criteriaUI();intervalUI();render();$('openHits').onclick=$('stockHits').onclick=hitList;$('pushConfig').onclick=pushSettings;
 async function followClose(){
+ if(location.hash==='#screen')return dwOpenNew();
+ if(location.hash==='#zen')return zenOpen(null,true);
+ if(location.hash==='#changes')return showChanges();
+ if(location.hash==='#health')return showHealth();
  if(location.hash==='#hits')return hitList();
  if(!cloudBlocked()&&!cloudBusy&&localStorage.getItem('dw-api'))try{await readClose()}catch(e){$('status').textContent='終値読込失敗・前回値を保持'}
 }
 cloudSync().then(followClose).then(()=>autoTick());
-window.addEventListener('hashchange',()=>{if(location.hash==='#hits')hitList()});
-navigator.serviceWorker?.addEventListener('message',e=>{if(e.data==='dw-hits')hitList()});
+window.addEventListener('hashchange',()=>{if(location.hash==='#screen')dwOpenNew();else if(location.hash==='#zen')zenOpen(null,true);else if(location.hash==='#changes')showChanges();else if(location.hash==='#health')showHealth();else if(location.hash==='#hits')hitList()});
+navigator.serviceWorker?.addEventListener('message',e=>{if(e.data==='dw-screen')dwOpenNew();else if(e.data==='dw-zen')zenOpen(null,true);else if(e.data==='dw-changes')showChanges();else if(e.data==='dw-health')showHealth();else if(e.data==='dw-hits')hitList()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(followClose,1200)});
 setInterval(()=>{if(!document.hidden&&location.hash!=='#hits')followClose()},900000);
 if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(console.warn);
@@ -615,6 +1377,91 @@ function holdingCard(s){
 function priceBlock(s){let b=el('div','','quote-block');let d=new Date(s.quoteDate);if(s.hold)b.append(el('small','評価額'),el('strong',s.price>0?yen(s.price*s.qty)+' 円':'未取得','dw-card-value'));b.append(el(s.hold?'span':'strong',(s.hold?'株価 ':'')+(s.price?Number(s.price).toLocaleString('ja-JP')+' 円':'未取得')),el('small',Number.isFinite(+d)?new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(d)+' 時点':'株価時点不明'));return b;}
 function purchaseTargetDialog(s){let d=simpleDialog(s.name+" / 目標購入単価設定"),mode=el("select"),price=el("input"),yieldInput=el("input"),info=el("p"),ok=el("button","保存"),clear=el("button","解除");for(let [v,t] of [["price","購入単価を直接入力"],["yield","目標配当利回りから計算"]]){let o=el("option",t);o.value=v;mode.append(o)}mode.value=s.purchaseTargetYield>0?"yield":"price";for(let x of [price,yieldInput]){x.type="number";x.min="0.01";x.step="any"}price.value=s.purchaseTarget??"";yieldInput.value=s.purchaseTargetYield??4;let pl=el("label","目標購入単価（円）"),yl=el("label","目標配当利回り（%）");pl.append(price);yl.append(yieldInput);function calc(){let a=forecast(s),y=Number(yieldInput.value);pl.hidden=mode.value!=="price";yl.hidden=mode.value!=="yield";let p=mode.value==="yield"&&a>0&&y>0?Math.floor(a*100/y):mode.value==="price"?Number(price.value):null;info.textContent="今期年間配当予想"+"："+(a==null?"未取得":fmt(a)+"円")+" / 目標価格："+(p>0?yen(p)+"円":"未設定")+" / 利回り："+pct(a,p);ok.disabled=!(p>0&&Number.isFinite(p));return p}mode.onchange=price.oninput=yieldInput.oninput=calc;ok.onclick=()=>{let p=calc();if(!(p>0))return;s.purchaseTarget=p;s.purchaseTargetYield=mode.value==="yield"?Number(yieldInput.value):null;d.close();save(s.code)};clear.onclick=()=>{s.purchaseTarget=null;s.purchaseTargetYield=null;d.close();save(s.code)};d.append(mode,pl,yl,info,ok,clear);calc();}
 document.addEventListener("pointerdown",e=>{let d=e.target;if(d instanceof HTMLDialogElement){let r=d.getBoundingClientRect();d.dataset.outside=String(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)}},true);document.addEventListener("click",e=>{let d=e.target;if(d instanceof HTMLDialogElement&&d.open&&d.dataset.outside==="true"){let r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();d.dataset.outside="false"}},true);
+function healthButton(){
+ const b=el('button','取得状況');b.onclick=showHealth;return b;
+}
+async function showHealth(){
+ if(location.hash==='#health')history.replaceState(null,'',location.pathname+location.search);
+ document.getElementById('dwHealth')?.remove();
+ const d=simpleDialog('取得状況'),body=el('div','記録を読み込んでいます…','dw-health');
+ d.id='dwHealth';d.append(body);
+ if(!localStorage.getItem('dw-api')||!localStorage.getItem('dw-token')){
+   body.textContent='設定の「API・接続管理」で接続先と専用アクセストークンを保存してください。';return;
+ }
+ try{
+   const device=localStorage.getItem('dw-push-id');
+   const r=await closePost('health',{device}),q=r.quote,a=r.quota,p=r.push;
+   if(!q||!a||!p)throw Error('invalid mode');
+   const stamp=t=>t?jst(t):'記録なし';
+   const section=(title,status,warn=false)=>{
+     const box=el('section'),header=el('header');
+     header.append(el('strong',title),el('b',status,warn?'warn':''));
+     box.append(header);body.append(box);
+     return (s,w=false)=>box.append(el('div',s,w?'warn':''));
+   };
+   body.replaceChildren(el('small','API接続・認証済み　／　保存済みの記録を表示中'));
+   const quote=section('終値',closeLabels[q.status]||'未確認',q.status!=='ok');
+   quote((q.day||'基準日未確認')+(Number.isInteger(q.total)?'　対象 '+q.total+' 銘柄':'')+'　未取得 '+(q.missing??'—')+' 件');
+   quote('判定更新　'+stamp(q.at));
+   quote('本日の株価取得枠　'+q.used+' / '+q.limit+' 回',q.used>=q.limit);
+   for(const m of q.details||[]){
+     const stock=data.find(s=>s.code===m.code);
+     quote([m.code,stock?.name,m.reason].filter(Boolean).join('　'),true);
+     if(m.retry)quote(Date.now()>=m.retry?'再試行できます。「株価更新」を押してください。':'再試行の目安　'+stamp(m.retry));
+   }
+   if(q.used>=q.limit)quote('本日の取得枠を使い切りました。翌日以降に再確認してください。',true);
+   const api=section('EDINET DB',r.configured?'残り '+a.remaining+' 回':'キー未設定',!r.configured||!a.remaining);
+   api('本日の推定使用数　'+a.estimated+' 回　／　アプリ上限 '+a.internalLimit+' 回');
+   for(const [key,label] of [['finance','財務'],['forecast','配当予想'],['dividend','配当履歴']]){
+     const b=r[key],line=section(label,!b?'記録なし':b.failed?'エラー '+b.failed+' 件':'取得済み',!!b?.failed);
+     if(!b)continue;
+     line('最終試行　'+stamp(b.at));
+     if(b.failed)line('前回の正常取得　'+stamp(b.lastOK));
+     for(const e of b.errors||[])line([e.code,e.reason].filter(Boolean).join('　'),true);
+     if(b.failed>10)line('先頭10件を表示');
+   }
+   const rev=cloudMeta()?.revision,known=Number.isInteger(rev)&&Number.isInteger(q.revision);
+   const sync=section('同期番号',!known?'未確認':rev===q.revision?'一致':'差分あり',known&&rev!==q.revision);
+   sync('この端末 '+(rev??'—')+'　／　終値判定時 '+(q.revision??'—'));
+   if(known&&rev!==q.revision)sync('設定で同期差分を確認し、同期後に株価を更新してください。');
+   const tick=section('定期実行',r.tick?.result||'記録なし',r.tick?.result==='失敗');
+   tick('最終実行　'+stamp(r.tick?.at));
+   const push=section('目安到達通知',p.enabled?'登録端末あり':'登録端末なし',p.status==='failed');
+   push('判定日の送信　'+({accepted:'送信受付済み',failed:'送信失敗'}[p.status]||'記録なし'),p.status==='failed');
+   if(p.at)push(stamp(p.at));
+   if(Array.isArray(r.incidents)){
+     const line=section('取得異常・復旧通知',r.notify?'ON':'OFF');
+     line('この端末のみ。取得に失敗したときと復旧したときに、種類ごとに一度ずつお知らせします。');
+     if(!r.registered)line('先に設定で目安到達通知をONにしてください。');
+     else{
+       const button=el('button',r.notify?'取得通知をOFFにする':'取得通知をONにする'),msg=el('small');
+       body.lastElementChild.append(button,msg);
+       button.onclick=async()=>{
+         button.disabled=true;
+         try{
+           const res=await closePost('healthSet',{device,enabled:!r.notify});
+           if(res.enabled!==!r.notify)throw Error();
+           r.notify=res.enabled;
+           button.parentNode.querySelector('b').textContent=r.notify?'ON':'OFF';
+           button.textContent=r.notify?'取得通知をOFFにする':'取得通知をONにする';
+           msg.textContent=' 設定を保存しました';
+         }catch(_){msg.textContent=' 保存できません。端末の通知登録を確認してください。'}
+         finally{button.disabled=false}
+       };
+     }
+     for(const i of r.incidents){
+       const name=({quote:'終値',finance:'財務',forecast:'配当予想',dividend:'配当履歴'})[i.source];
+       const warning=i.open.length>0;
+       line(name+'　'+(warning?'未解消 '+i.open.slice(0,10).map(c=>c==='*'?'全般':c).join('・')+(i.open.length>10?' ほか':''):'復旧済み'),warning);
+       line(stamp(i.at)+(i.delivery==='failed'?'　通知送信失敗':i.delivery==='accepted'?'　通知受付済み':''),i.delivery==='failed');
+     }
+   }
+   body.append(el('small','記録はこの版の導入後から蓄積します。外部サービスへの接続テストや株価更新は行いません。'));
+ }catch(e){
+   body.textContent=e.message==='unauthorized'?'認証失敗。保存済みトークンを確認してください。':e.message==='invalid mode'?'接続先が取得状況の表示に未対応です。':e.message.includes('処理中')?e.message:'読み込みに失敗しました。通信環境と接続先を確認してください。';
+ }
+}
+
 function simpleDialog(title){let d=el('dialog');d.append(el('h2',title));let b=el('button','閉じる');b.onclick=()=>d.close();d.append(b);document.body.append(d);d.onclose=()=>d.remove();d.showModal();return d;}
 function scoreDialog(s,v){let d=simpleDialog(s.name+' / Ver.'+v+'.0');let x=v===1?financialDetail(s):detailV2(s);x.open=true;d.append(x);}
 function acquisitionRank(){let d=simpleDialog('取得利回りランキング（予想優先）');let rows=data.filter(s=>s.hold&&avg(s)>0&&basis(s)!=null).sort((a,b)=>basis(b)/avg(b)-basis(a)/avg(a));let max=Math.max(1,...rows.map(s=>100*basis(s)/avg(s)));for(let s of rows){let v=100*basis(s)/avg(s),b=el('button',s.code+' '+s.name+' '+fmt(v)+'%');b.onclick=()=>{d.close();openRankStock(s.code)};let bar=el('progress');bar.max=max;bar.value=v;d.append(b,bar);}d.append(el('small','未取得 '+(data.filter(s=>s.hold).length-rows.length)+'銘柄'));}
@@ -638,4 +1485,8 @@ document.addEventListener('pointerdown',e=>{dwOutsideStock=dwStockOutside(e)?Arr
 function dwCloseStocks(items){if(!items.length)return;if(rankReturn&&items.some(d=>d.id==='stock-'+rankStock)){returnToRank();return;}for(const d of items)d.open=false;if(items.some(d=>d.id==='stock-'+rankStock)){rankStock=null;rankDetailTab=null;}}
 document.addEventListener('click',e=>{const items=dwOutsideStock;dwOutsideStock=null;if(items&&dwStockOutside(e))dwCloseStocks(items.filter(d=>d.isConnected&&d.open));},true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]'))dwCloseStocks(Array.from(document.querySelectorAll('#list details[id^="stock-"][open]')));});
+if(localStorage.getItem('dw-api')){
+ const src=localStorage.getItem('dw-api');
+ closePost('zenRead').then(r=>{if(!zenCache){zenRemember(r,src);if(tab==='home')renderDash()}}).catch(()=>{});
+}
 </script></body></html>
