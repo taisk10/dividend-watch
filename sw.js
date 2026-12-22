@@ -1,5 +1,5 @@
-const C='dividend-v248-'+self.registration.scope;
-self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./manifest.webmanifest?v=248','./icon-192.png','./icon-512.png','./icon-192.png?v=248','./icon-512.png?v=248'])).then(()=>self.skipWaiting())));
+const C='dividend-v249-'+self.registration.scope;
+self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./manifest.webmanifest?v=249','./icon-192.png','./icon-512.png','./icon-192.png?v=249','./icon-512.png?v=249'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('dividend-v')&&k.endsWith('-'+self.registration.scope)&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
  if(e.request.method==='GET'&&e.request.url.startsWith(self.registration.scope))
